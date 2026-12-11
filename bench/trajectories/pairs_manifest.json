@@ -1,0 +1,84 @@
+{
+  "pairs": [
+    {
+      "id": "01_saas_admin_s1_to_s2",
+      "prev_file": "01_saas_admin/step_1.html",
+      "next_file": "01_saas_admin/step_2.html"
+    },
+    {
+      "id": "01_saas_admin_s2_to_s3",
+      "prev_file": "01_saas_admin/step_2.html",
+      "next_file": "01_saas_admin/step_3.html"
+    },
+    {
+      "id": "01_saas_admin_s3_to_s4",
+      "prev_file": "01_saas_admin/step_3.html",
+      "next_file": "01_saas_admin/step_4.html"
+    },
+    {
+      "id": "01_saas_admin_s4_to_s5",
+      "prev_file": "01_saas_admin/step_4.html",
+      "next_file": "01_saas_admin/step_5.html"
+    },
+    {
+      "id": "02_ecommerce_checkout_s1_to_s2",
+      "prev_file": "02_ecommerce_checkout/step_1.html",
+      "next_file": "02_ecommerce_checkout/step_2.html"
+    },
+    {
+      "id": "02_ecommerce_checkout_s2_to_s3",
+      "prev_file": "02_ecommerce_checkout/step_2.html",
+      "next_file": "02_ecommerce_checkout/step_3.html"
+    },
+    {
+      "id": "02_ecommerce_checkout_s3_to_s4",
+      "prev_file": "02_ecommerce_checkout/step_3.html",
+      "next_file": "02_ecommerce_checkout/step_4.html"
+    },
+    {
+      "id": "02_ecommerce_checkout_s4_to_s5",
+      "prev_file": "02_ecommerce_checkout/step_4.html",
+      "next_file": "02_ecommerce_checkout/step_5.html"
+    },
+    {
+      "id": "03_billing_invoices_s1_to_s2",
+      "prev_file": "03_billing_invoices/step_1.html",
+      "next_file": "03_billing_invoices/step_2.html"
+    },
+    {
+      "id": "03_billing_invoices_s2_to_s3",
+      "prev_file": "03_billing_invoices/step_2.html",
+      "next_file": "03_billing_invoices/step_3.html"
+    },
+    {
+      "id": "03_billing_invoices_s3_to_s4",
+      "prev_file": "03_billing_invoices/step_3.html",
+      "next_file": "03_billing_invoices/step_4.html"
+    },
+    {
+      "id": "03_billing_invoices_s4_to_s5",
+      "prev_file": "03_billing_invoices/step_4.html",
+      "next_file": "03_billing_invoices/step_5.html"
+    },
+    {
+      "id": "04_github_pr_review_s1_to_s2",
+      "prev_file": "04_github_pr_review/step_1.html",
+      "next_file": "04_github_pr_review/step_2.html"
+    },
+    {
+      "id": "04_github_pr_review_s2_to_s3",
+      "prev_file": "04_github_pr_review/step_2.html",
+      "next_file": "04_github_pr_review/step_3.html"
+    },
+    {
+      "id": "04_github_pr_review_s3_to_s4",
+      "prev_file": "04_github_pr_review/step_3.html",
+      "next_file": "04_github_pr_review/step_4.html"
+    },
+    {
+      "id": "04_github_pr_review_s4_to_s5",
+      "prev_file": "04_github_pr_review/step_4.html",
+      "next_file": "04_github_pr_review/step_5.html"
+    }
+  ]
+}

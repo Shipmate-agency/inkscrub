@@ -1,0 +1,602 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><title>SignalFeed Search</title>
+<style id="app-inline-css-36">
+.tw-gen-36-0 { display: flex; padding: 0px 0px; color: #000; border-radius: 0px; }
+.tw-gen-36-1 { display: flex; padding: 1px 3px; color: #037; border-radius: 1px; }
+.tw-gen-36-2 { display: flex; padding: 2px 6px; color: #074; border-radius: 2px; }
+.tw-gen-36-3 { display: flex; padding: 3px 9px; color: #111; border-radius: 3px; }
+.tw-gen-36-4 { display: flex; padding: 4px 12px; color: #148; border-radius: 4px; }
+.tw-gen-36-5 { display: flex; padding: 5px 15px; color: #185; border-radius: 5px; }
+.tw-gen-36-6 { display: flex; padding: 6px 18px; color: #222; border-radius: 6px; }
+.tw-gen-36-7 { display: flex; padding: 7px 21px; color: #259; border-radius: 7px; }
+.tw-gen-36-8 { display: flex; padding: 8px 0px; color: #296; border-radius: 0px; }
+.tw-gen-36-9 { display: flex; padding: 9px 3px; color: #333; border-radius: 1px; }
+.tw-gen-36-10 { display: flex; padding: 10px 6px; color: #370; border-radius: 2px; }
+.tw-gen-36-11 { display: flex; padding: 11px 9px; color: #407; border-radius: 3px; }
+.tw-gen-36-12 { display: flex; padding: 12px 12px; color: #444; border-radius: 4px; }
+.tw-gen-36-13 { display: flex; padding: 13px 15px; color: #481; border-radius: 5px; }
+.tw-gen-36-14 { display: flex; padding: 14px 18px; color: #518; border-radius: 6px; }
+.tw-gen-36-15 { display: flex; padding: 15px 21px; color: #555; border-radius: 7px; }
+.tw-gen-36-16 { display: flex; padding: 0px 0px; color: #592; border-radius: 0px; }
+.tw-gen-36-17 { display: flex; padding: 1px 3px; color: #629; border-radius: 1px; }
+.tw-gen-36-18 { display: flex; padding: 2px 6px; color: #666; border-radius: 2px; }
+.tw-gen-36-19 { display: flex; padding: 3px 9px; color: #703; border-radius: 3px; }
+.tw-gen-36-20 { display: flex; padding: 4px 12px; color: #740; border-radius: 4px; }
+.tw-gen-36-21 { display: flex; padding: 5px 15px; color: #777; border-radius: 5px; }
+.tw-gen-36-22 { display: flex; padding: 6px 18px; color: #814; border-radius: 6px; }
+.tw-gen-36-23 { display: flex; padding: 7px 21px; color: #851; border-radius: 7px; }
+.tw-gen-36-24 { display: flex; padding: 8px 0px; color: #888; border-radius: 0px; }
+.tw-gen-36-25 { display: flex; padding: 9px 3px; color: #925; border-radius: 1px; }
+.tw-gen-36-26 { display: flex; padding: 10px 6px; color: #962; border-radius: 2px; }
+.tw-gen-36-27 { display: flex; padding: 11px 9px; color: #000; border-radius: 3px; }
+.tw-gen-36-28 { display: flex; padding: 12px 12px; color: #037; border-radius: 4px; }
+.tw-gen-36-29 { display: flex; padding: 13px 15px; color: #074; border-radius: 5px; }
+.tw-gen-36-30 { display: flex; padding: 14px 18px; color: #111; border-radius: 6px; }
+.tw-gen-36-31 { display: flex; padding: 15px 21px; color: #148; border-radius: 7px; }
+.tw-gen-36-32 { display: flex; padding: 0px 0px; color: #185; border-radius: 0px; }
+.tw-gen-36-33 { display: flex; padding: 1px 3px; color: #222; border-radius: 1px; }
+.tw-gen-36-34 { display: flex; padding: 2px 6px; color: #259; border-radius: 2px; }
+.tw-gen-36-35 { display: flex; padding: 3px 9px; color: #296; border-radius: 3px; }
+.tw-gen-36-36 { display: flex; padding: 4px 12px; color: #333; border-radius: 4px; }
+.tw-gen-36-37 { display: flex; padding: 5px 15px; color: #370; border-radius: 5px; }
+.tw-gen-36-38 { display: flex; padding: 6px 18px; color: #407; border-radius: 6px; }
+.tw-gen-36-39 { display: flex; padding: 7px 21px; color: #444; border-radius: 7px; }
+.tw-gen-36-40 { display: flex; padding: 8px 0px; color: #481; border-radius: 0px; }
+.tw-gen-36-41 { display: flex; padding: 9px 3px; color: #518; border-radius: 1px; }
+.tw-gen-36-42 { display: flex; padding: 10px 6px; color: #555; border-radius: 2px; }
+.tw-gen-36-43 { display: flex; padding: 11px 9px; color: #592; border-radius: 3px; }
+.tw-gen-36-44 { display: flex; padding: 12px 12px; color: #629; border-radius: 4px; }
+.tw-gen-36-45 { display: flex; padding: 13px 15px; color: #666; border-radius: 5px; }
+.tw-gen-36-46 { display: flex; padding: 14px 18px; color: #703; border-radius: 6px; }
+.tw-gen-36-47 { display: flex; padding: 15px 21px; color: #740; border-radius: 7px; }
+.tw-gen-36-48 { display: flex; padding: 0px 0px; color: #777; border-radius: 0px; }
+.tw-gen-36-49 { display: flex; padding: 1px 3px; color: #814; border-radius: 1px; }
+.tw-gen-36-50 { display: flex; padding: 2px 6px; color: #851; border-radius: 2px; }
+.tw-gen-36-51 { display: flex; padding: 3px 9px; color: #888; border-radius: 3px; }
+.tw-gen-36-52 { display: flex; padding: 4px 12px; color: #925; border-radius: 4px; }
+.tw-gen-36-53 { display: flex; padding: 5px 15px; color: #962; border-radius: 5px; }
+.tw-gen-36-54 { display: flex; padding: 6px 18px; color: #000; border-radius: 6px; }
+.tw-gen-36-55 { display: flex; padding: 7px 21px; color: #037; border-radius: 7px; }
+.tw-gen-36-56 { display: flex; padding: 8px 0px; color: #074; border-radius: 0px; }
+.tw-gen-36-57 { display: flex; padding: 9px 3px; color: #111; border-radius: 1px; }
+.tw-gen-36-58 { display: flex; padding: 10px 6px; color: #148; border-radius: 2px; }
+.tw-gen-36-59 { display: flex; padding: 11px 9px; color: #185; border-radius: 3px; }
+.tw-gen-36-60 { display: flex; padding: 12px 12px; color: #222; border-radius: 4px; }
+.tw-gen-36-61 { display: flex; padding: 13px 15px; color: #259; border-radius: 5px; }
+.tw-gen-36-62 { display: flex; padding: 14px 18px; color: #296; border-radius: 6px; }
+.tw-gen-36-63 { display: flex; padding: 15px 21px; color: #333; border-radius: 7px; }
+.tw-gen-36-64 { display: flex; padding: 0px 0px; color: #370; border-radius: 0px; }
+.tw-gen-36-65 { display: flex; padding: 1px 3px; color: #407; border-radius: 1px; }
+.tw-gen-36-66 { display: flex; padding: 2px 6px; color: #444; border-radius: 2px; }
+.tw-gen-36-67 { display: flex; padding: 3px 9px; color: #481; border-radius: 3px; }
+.tw-gen-36-68 { display: flex; padding: 4px 12px; color: #518; border-radius: 4px; }
+.tw-gen-36-69 { display: flex; padding: 5px 15px; color: #555; border-radius: 5px; }
+.tw-gen-36-70 { display: flex; padding: 6px 18px; color: #592; border-radius: 6px; }
+.tw-gen-36-71 { display: flex; padding: 7px 21px; color: #629; border-radius: 7px; }
+.tw-gen-36-72 { display: flex; padding: 8px 0px; color: #666; border-radius: 0px; }
+.tw-gen-36-73 { display: flex; padding: 9px 3px; color: #703; border-radius: 1px; }
+.tw-gen-36-74 { display: flex; padding: 10px 6px; color: #740; border-radius: 2px; }
+.tw-gen-36-75 { display: flex; padding: 11px 9px; color: #777; border-radius: 3px; }
+.tw-gen-36-76 { display: flex; padding: 12px 12px; color: #814; border-radius: 4px; }
+.tw-gen-36-77 { display: flex; padding: 13px 15px; color: #851; border-radius: 5px; }
+.tw-gen-36-78 { display: flex; padding: 14px 18px; color: #888; border-radius: 6px; }
+.tw-gen-36-79 { display: flex; padding: 15px 21px; color: #925; border-radius: 7px; }
+.tw-gen-36-80 { display: flex; padding: 0px 0px; color: #962; border-radius: 0px; }
+.tw-gen-36-81 { display: flex; padding: 1px 3px; color: #000; border-radius: 1px; }
+.tw-gen-36-82 { display: flex; padding: 2px 6px; color: #037; border-radius: 2px; }
+.tw-gen-36-83 { display: flex; padding: 3px 9px; color: #074; border-radius: 3px; }
+.tw-gen-36-84 { display: flex; padding: 4px 12px; color: #111; border-radius: 4px; }
+.tw-gen-36-85 { display: flex; padding: 5px 15px; color: #148; border-radius: 5px; }
+.tw-gen-36-86 { display: flex; padding: 6px 18px; color: #185; border-radius: 6px; }
+.tw-gen-36-87 { display: flex; padding: 7px 21px; color: #222; border-radius: 7px; }
+.tw-gen-36-88 { display: flex; padding: 8px 0px; color: #259; border-radius: 0px; }
+.tw-gen-36-89 { display: flex; padding: 9px 3px; color: #296; border-radius: 1px; }
+.tw-gen-36-90 { display: flex; padding: 10px 6px; color: #333; border-radius: 2px; }
+.tw-gen-36-91 { display: flex; padding: 11px 9px; color: #370; border-radius: 3px; }
+.tw-gen-36-92 { display: flex; padding: 12px 12px; color: #407; border-radius: 4px; }
+.tw-gen-36-93 { display: flex; padding: 13px 15px; color: #444; border-radius: 5px; }
+.tw-gen-36-94 { display: flex; padding: 14px 18px; color: #481; border-radius: 6px; }
+.tw-gen-36-95 { display: flex; padding: 15px 21px; color: #518; border-radius: 7px; }
+.tw-gen-36-96 { display: flex; padding: 0px 0px; color: #555; border-radius: 0px; }
+.tw-gen-36-97 { display: flex; padding: 1px 3px; color: #592; border-radius: 1px; }
+.tw-gen-36-98 { display: flex; padding: 2px 6px; color: #629; border-radius: 2px; }
+.tw-gen-36-99 { display: flex; padding: 3px 9px; color: #666; border-radius: 3px; }
+.tw-gen-36-100 { display: flex; padding: 4px 12px; color: #703; border-radius: 4px; }
+.tw-gen-36-101 { display: flex; padding: 5px 15px; color: #740; border-radius: 5px; }
+.tw-gen-36-102 { display: flex; padding: 6px 18px; color: #777; border-radius: 6px; }
+.tw-gen-36-103 { display: flex; padding: 7px 21px; color: #814; border-radius: 7px; }
+.tw-gen-36-104 { display: flex; padding: 8px 0px; color: #851; border-radius: 0px; }
+.tw-gen-36-105 { display: flex; padding: 9px 3px; color: #888; border-radius: 1px; }
+.tw-gen-36-106 { display: flex; padding: 10px 6px; color: #925; border-radius: 2px; }
+.tw-gen-36-107 { display: flex; padding: 11px 9px; color: #962; border-radius: 3px; }
+.tw-gen-36-108 { display: flex; padding: 12px 12px; color: #000; border-radius: 4px; }
+.tw-gen-36-109 { display: flex; padding: 13px 15px; color: #037; border-radius: 5px; }
+.tw-gen-36-110 { display: flex; padding: 14px 18px; color: #074; border-radius: 6px; }
+.tw-gen-36-111 { display: flex; padding: 15px 21px; color: #111; border-radius: 7px; }
+.tw-gen-36-112 { display: flex; padding: 0px 0px; color: #148; border-radius: 0px; }
+.tw-gen-36-113 { display: flex; padding: 1px 3px; color: #185; border-radius: 1px; }
+.tw-gen-36-114 { display: flex; padding: 2px 6px; color: #222; border-radius: 2px; }
+.tw-gen-36-115 { display: flex; padding: 3px 9px; color: #259; border-radius: 3px; }
+.tw-gen-36-116 { display: flex; padding: 4px 12px; color: #296; border-radius: 4px; }
+.tw-gen-36-117 { display: flex; padding: 5px 15px; color: #333; border-radius: 5px; }
+.tw-gen-36-118 { display: flex; padding: 6px 18px; color: #370; border-radius: 6px; }
+.tw-gen-36-119 { display: flex; padding: 7px 21px; color: #407; border-radius: 7px; }
+.tw-gen-36-120 { display: flex; padding: 8px 0px; color: #444; border-radius: 0px; }
+.tw-gen-36-121 { display: flex; padding: 9px 3px; color: #481; border-radius: 1px; }
+.tw-gen-36-122 { display: flex; padding: 10px 6px; color: #518; border-radius: 2px; }
+.tw-gen-36-123 { display: flex; padding: 11px 9px; color: #555; border-radius: 3px; }
+.tw-gen-36-124 { display: flex; padding: 12px 12px; color: #592; border-radius: 4px; }
+.tw-gen-36-125 { display: flex; padding: 13px 15px; color: #629; border-radius: 5px; }
+.tw-gen-36-126 { display: flex; padding: 14px 18px; color: #666; border-radius: 6px; }
+.tw-gen-36-127 { display: flex; padding: 15px 21px; color: #703; border-radius: 7px; }
+.tw-gen-36-128 { display: flex; padding: 0px 0px; color: #740; border-radius: 0px; }
+.tw-gen-36-129 { display: flex; padding: 1px 3px; color: #777; border-radius: 1px; }
+.visually-hidden-trap { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.promo-ghost-hidden { display: none !important; }
+</style>
+<script id="__NEXT_DATA__" type="application/json">{"props": {"pageProps": {"items": [{"id": "item_0", "slug": "record-alpha-36-0", "sku": "SKU-14885", "flags": [true, false, true, false], "metrics": {"views": 31813, "ctr": 0.2816}, "tags": ["featured", "verified", "v2", "bucket-0"]}, {"id": "item_1", "slug": "record-alpha-36-1", "sku": "SKU-91896", "flags": [true, false, true, false], "metrics": {"views": 91139, "ctr": 0.3049}, "tags": ["featured", "verified", "v2", "bucket-1"]}, {"id": "item_2", "slug": "record-alpha-36-2", "sku": "SKU-75386", "flags": [true, false, true, false], "metrics": {"views": 85301, "ctr": 0.7081}, "tags": ["featured", "verified", "v2", "bucket-2"]}, {"id": "item_3", "slug": "record-alpha-36-3", "sku": "SKU-93609", "flags": [true, false, true, false], "metrics": {"views": 28752, "ctr": 0.8635}, "tags": ["featured", "verified", "v2", "bucket-3"]}, {"id": "item_4", "slug": "record-alpha-36-4", "sku": "SKU-72276", "flags": [true, false, true, false], "metrics": {"views": 21927, "ctr": 0.5668}, "tags": ["featured", "verified", "v2", "bucket-4"]}, {"id": "item_5", "slug": "record-alpha-36-5", "sku": "SKU-64006", "flags": [true, false, true, false], "metrics": {"views": 89219, "ctr": 0.7042}, "tags": ["featured", "verified", "v2", "bucket-5"]}, {"id": "item_6", "slug": "record-alpha-36-6", "sku": "SKU-68775", "flags": [true, false, true, false], "metrics": {"views": 29776, "ctr": 0.6993}, "tags": ["featured", "verified", "v2", "bucket-6"]}, {"id": "item_7", "slug": "record-alpha-36-7", "sku": "SKU-99802", "flags": [true, false, true, false], "metrics": {"views": 1227, "ctr": 0.2716}, "tags": ["featured", "verified", "v2", "bucket-0"]}, {"id": "item_8", "slug": "record-alpha-36-8", "sku": "SKU-35838", "flags": [true, false, true, false], "metrics": {"views": 34421, "ctr": 0.3505}, "tags": ["featured", "verified", "v2", "bucket-1"]}, {"id": "item_9", "slug": "record-alpha-36-9", "sku": "SKU-25905", "flags": [true, false, true, false], "metrics": {"views": 20759, "ctr": 0.1905}, "tags": ["featured", "verified", "v2", "bucket-2"]}, {"id": "item_10", "slug": "record-alpha-36-10", "sku": "SKU-71792", "flags": [true, false, true, false], "metrics": {"views": 6701, "ctr": 0.936}, "tags": ["featured", "verified", "v2", "bucket-3"]}, {"id": "item_11", "slug": "record-alpha-36-11", "sku": "SKU-13399", "flags": [true, false, true, false], "metrics": {"views": 3795, "ctr": 0.4772}, "tags": ["featured", "verified", "v2", "bucket-4"]}, {"id": "item_12", "slug": "record-alpha-36-12", "sku": "SKU-52205", "flags": [true, false, true, false], "metrics": {"views": 54012, "ctr": 0.0497}, "tags": ["featured", "verified", "v2", "bucket-5"]}, {"id": "item_13", "slug": "record-alpha-36-13", "sku": "SKU-81146", "flags": [true, false, true, false], "metrics": {"views": 47642, "ctr": 0.495}, "tags": ["featured", "verified", "v2", "bucket-6"]}, {"id": "item_14", "slug": "record-alpha-36-14", "sku": "SKU-19269", "flags": [true, false, true, false], "metrics": {"views": 41633, "ctr": 0.5726}, "tags": ["featured", "verified", "v2", "bucket-0"]}, {"id": "item_15", "slug": "record-alpha-36-15", "sku": "SKU-55329", "flags": [true, false, true, false], "metrics": {"views": 91933, "ctr": 0.6694}, "tags": ["featured", "verified", "v2", "bucket-1"]}, {"id": "item_16", "slug": "record-alpha-36-16", "sku": "SKU-73330", "flags": [true, false, true, false], "metrics": {"views": 23661, "ctr": 0.3407}, "tags": ["featured", "verified", "v2", "bucket-2"]}, {"id": "item_17", "slug": "record-alpha-36-17", "sku": "SKU-19221", "flags": [true, false, true, false], "metrics": {"views": 3125, "ctr": 0.2374}, "tags": ["featured", "verified", "v2", "bucket-3"]}, {"id": "item_18", "slug": "record-alpha-36-18", "sku": "SKU-89773", "flags": [true, false, true, false], "metrics": {"views": 53147, "ctr": 0.3039}, "tags": ["featured", "verified", "v2", "bucket-4"]}, {"id": "item_19", "slug": "record-alpha-36-19", "sku": "SKU-51102", "flags": [true, false, true, false], "metrics": {"views": 29035, "ctr": 0.3232}, "tags": ["featured", "verified", "v2", "bucket-5"]}, {"id": "item_20", "slug": "record-alpha-36-20", "sku": "SKU-91214", "flags": [true, false, true, false], "metrics": {"views": 30025, "ctr": 0.3453}, "tags": ["featured", "verified", "v2", "bucket-6"]}, {"id": "item_21", "slug": "record-alpha-36-21", "sku": "SKU-98484", "flags": [true, false, true, false], "metrics": {"views": 77227, "ctr": 0.6289}, "tags": ["featured", "verified", "v2", "bucket-0"]}, {"id": "item_22", "slug": "record-alpha-36-22", "sku": "SKU-60319", "flags": [true, false, true, false], "metrics": {"views": 53161, "ctr": 0.369}, "tags": ["featured", "verified", "v2", "bucket-1"]}, {"id": "item_23", "slug": "record-alpha-36-23", "sku": "SKU-75317", "flags": [true, false, true, false], "metrics": {"views": 59213, "ctr": 0.0605}, "tags": ["featured", "verified", "v2", "bucket-2"]}, {"id": "item_24", "slug": "record-alpha-36-24", "sku": "SKU-98300", "flags": [true, false, true, false], "metrics": {"views": 10276, "ctr": 0.886}, "tags": ["featured", "verified", "v2", "bucket-3"]}, {"id": "item_25", "slug": "record-alpha-36-25", "sku": "SKU-75860", "flags": [true, false, true, false], "metrics": {"views": 73067, "ctr": 0.8046}, "tags": ["featured", "verified", "v2", "bucket-4"]}, {"id": "item_26", "slug": "record-alpha-36-26", "sku": "SKU-50985", "flags": [true, false, true, false], "metrics": {"views": 71152, "ctr": 0.2846}, "tags": ["featured", "verified", "v2", "bucket-5"]}, {"id": "item_27", "slug": "record-alpha-36-27", "sku": "SKU-72078", "flags": [true, false, true, false], "metrics": {"views": 16049, "ctr": 0.9384}, "tags": ["featured", "verified", "v2", "bucket-6"]}, {"id": "item_28", "slug": "record-alpha-36-28", "sku": "SKU-59761", "flags": [true, false, true, false], "metrics": {"views": 71066, "ctr": 0.1895}, "tags": ["featured", "verified", "v2", "bucket-0"]}, {"id": "item_29", "slug": "record-alpha-36-29", "sku": "SKU-28053", "flags": [true, false, true, false], "metrics": {"views": 83581, "ctr": 0.0781}, "tags": ["featured", "verified", "v2", "bucket-1"]}, {"id": "item_30", "slug": "record-alpha-36-30", "sku": "SKU-62265", "flags": [true, false, true, false], "metrics": {"views": 89710, "ctr": 0.8662}, "tags": ["featured", "verified", "v2", "bucket-2"]}, {"id": "item_31", "slug": "record-alpha-36-31", "sku": "SKU-70408", "flags": [true, false, true, false], "metrics": {"views": 31051, "ctr": 0.1165}, "tags": ["featured", "verified", "v2", "bucket-3"]}, {"id": "item_32", "slug": "record-alpha-36-32", "sku": "SKU-36500", "flags": [true, false, true, false], "metrics": {"views": 35565, "ctr": 0.9976}, "tags": ["featured", "verified", "v2", "bucket-4"]}, {"id": "item_33", "slug": "record-alpha-36-33", "sku": "SKU-78371", "flags": [true, false, true, false], "metrics": {"views": 30882, "ctr": 0.2449}, "tags": ["featured", "verified", "v2", "bucket-5"]}, {"id": "item_34", "slug": "record-alpha-36-34", "sku": "SKU-74301", "flags": [true, false, true, false], "metrics": {"views": 52023, "ctr": 0.8047}, "tags": ["featured", "verified", "v2", "bucket-6"]}, {"id": "item_35", "slug": "record-alpha-36-35", "sku": "SKU-21799", "flags": [true, false, true, false], "metrics": {"views": 48134, "ctr": 0.2668}, "tags": ["featured", "verified", "v2", "bucket-0"]}, {"id": "item_36", "slug": "record-alpha-36-36", "sku": "SKU-27629", "flags": [true, false, true, false], "metrics": {"views": 79282, "ctr": 0.133}, "tags": ["featured", "verified", "v2", "bucket-1"]}, {"id": "item_37", "slug": "record-alpha-36-37", "sku": "SKU-46614", "flags": [true, false, true, false], "metrics": {"views": 98331, "ctr": 0.3635}, "tags": ["featured", "verified", "v2", "bucket-2"]}, {"id": "item_38", "slug": "record-alpha-36-38", "sku": "SKU-35559", "flags": [true, false, true, false], "metrics": {"views": 14387, "ctr": 0.3401}, "tags": ["featured", "verified", "v2", "bucket-3"]}, {"id": "item_39", "slug": "record-alpha-36-39", "sku": "SKU-46697", "flags": [true, false, true, false], "metrics": {"views": 68365, "ctr": 0.3276}, "tags": ["featured", "verified", "v2", "bucket-4"]}, {"id": "item_40", "slug": "record-alpha-36-40", "sku": "SKU-79711", "flags": [true, false, true, false], "metrics": {"views": 25807, "ctr": 0.4541}, "tags": ["featured", "verified", "v2", "bucket-5"]}, {"id": "item_41", "slug": "record-alpha-36-41", "sku": "SKU-91157", "flags": [true, false, true, false], "metrics": {"views": 47081, "ctr": 0.4308}, "tags": ["featured", "verified", "v2", "bucket-6"]}, {"id": "item_42", "slug": "record-alpha-36-42", "sku": "SKU-98668", "flags": [true, false, true, false], "metrics": {"views": 52314, "ctr": 0.5016}, "tags": ["featured", "verified", "v2", "bucket-0"]}, {"id": "item_43", "slug": "record-alpha-36-43", "sku": "SKU-12746", "flags": [true, false, true, false], "metrics": {"views": 74014, "ctr": 0.8218}, "tags": ["featured", "verified", "v2", "bucket-1"]}, {"id": "item_44", "slug": "record-alpha-36-44", "sku": "SKU-59584", "flags": [true, false, true, false], "metrics": {"views": 87980, "ctr": 0.1736}, "tags": ["featured", "verified", "v2", "bucket-2"]}, {"id": "item_45", "slug": "record-alpha-36-45", "sku": "SKU-41386", "flags": [true, false, true, false], "metrics": {"views": 6230, "ctr": 0.9236}, "tags": ["featured", "verified", "v2", "bucket-3"]}, {"id": "item_46", "slug": "record-alpha-36-46", "sku": "SKU-15102", "flags": [true, false, true, false], "metrics": {"views": 41498, "ctr": 0.4847}, "tags": ["featured", "verified", "v2", "bucket-4"]}, {"id": "item_47", "slug": "record-alpha-36-47", "sku": "SKU-28980", "flags": [true, false, true, false], "metrics": {"views": 8890, "ctr": 0.3503}, "tags": ["featured", "verified", "v2", "bucket-5"]}, {"id": "item_48", "slug": "record-alpha-36-48", "sku": "SKU-21833", "flags": [true, false, true, false], "metrics": {"views": 27401, "ctr": 0.5045}, "tags": ["featured", "verified", "v2", "bucket-6"]}, {"id": "item_49", "slug": "record-alpha-36-49", "sku": "SKU-28407", "flags": [true, false, true, false], "metrics": {"views": 59333, "ctr": 0.0858}, "tags": ["featured", "verified", "v2", "bucket-0"]}, {"id": "item_50", "slug": "record-alpha-36-50", "sku": "SKU-80580", "flags": [true, false, true, false], "metrics": {"views": 22668, "ctr": 0.7268}, "tags": ["featured", "verified", "v2", "bucket-1"]}, {"id": "item_51", "slug": "record-alpha-36-51", "sku": "SKU-42285", "flags": [true, false, true, false], "metrics": {"views": 70415, "ctr": 0.7081}, "tags": ["featured", "verified", "v2", "bucket-2"]}, {"id": "item_52", "slug": "record-alpha-36-52", "sku": "SKU-26532", "flags": [true, false, true, false], "metrics": {"views": 70318, "ctr": 0.984}, "tags": ["featured", "verified", "v2", "bucket-3"]}, {"id": "item_53", "slug": "record-alpha-36-53", "sku": "SKU-75851", "flags": [true, false, true, false], "metrics": {"views": 57264, "ctr": 0.8488}, "tags": ["featured", "verified", "v2", "bucket-4"]}, {"id": "item_54", "slug": "record-alpha-36-54", "sku": "SKU-57838", "flags": [true, false, true, false], "metrics": {"views": 23371, "ctr": 0.8071}, "tags": ["featured", "verified", "v2", "bucket-5"]}, {"id": "item_55", "slug": "record-alpha-36-55", "sku": "SKU-93894", "flags": [true, false, true, false], "metrics": {"views": 48611, "ctr": 0.7886}, "tags": ["featured", "verified", "v2", "bucket-6"]}, {"id": "item_56", "slug": "record-alpha-36-56", "sku": "SKU-70372", "flags": [true, false, true, false], "metrics": {"views": 56335, "ctr": 0.85}, "tags": ["featured", "verified", "v2", "bucket-0"]}, {"id": "item_57", "slug": "record-alpha-36-57", "sku": "SKU-57002", "flags": [true, false, true, false], "metrics": {"views": 35455, "ctr": 0.5557}, "tags": ["featured", "verified", "v2", "bucket-1"]}, {"id": "item_58", "slug": "record-alpha-36-58", "sku": "SKU-11255", "flags": [true, false, true, false], "metrics": {"views": 80716, "ctr": 0.991}, "tags": ["featured", "verified", "v2", "bucket-2"]}, {"id": "item_59", "slug": "record-alpha-36-59", "sku": "SKU-39604", "flags": [true, false, true, false], "metrics": {"views": 41933, "ctr": 0.0393}, "tags": ["featured", "verified", "v2", "bucket-3"]}, {"id": "item_60", "slug": "record-alpha-36-60", "sku": "SKU-46010", "flags": [true, false, true, false], "metrics": {"views": 11799, "ctr": 0.314}, "tags": ["featured", "verified", "v2", "bucket-4"]}, {"id": "item_61", "slug": "record-alpha-36-61", "sku": "SKU-45119", "flags": [true, false, true, false], "metrics": {"views": 67348, "ctr": 0.8227}, "tags": ["featured", "verified", "v2", "bucket-5"]}, {"id": "item_62", "slug": "record-alpha-36-62", "sku": "SKU-21495", "flags": [true, false, true, false], "metrics": {"views": 11192, "ctr": 0.3209}, "tags": ["featured", "verified", "v2", "bucket-6"]}, {"id": "item_63", "slug": "record-alpha-36-63", "sku": "SKU-79586", "flags": [true, false, true, false], "metrics": {"views": 2943, "ctr": 0.847}, "tags": ["featured", "verified", "v2", "bucket-0"]}, {"id": "item_64", "slug": "record-alpha-36-64", "sku": "SKU-85520", "flags": [true, false, true, false], "metrics": {"views": 2914, "ctr": 0.6882}, "tags": ["featured", "verified", "v2", "bucket-1"]}, {"id": "item_65", "slug": "record-alpha-36-65", "sku": "SKU-33341", "flags": [true, false, true, false], "metrics": {"views": 54997, "ctr": 0.8425}, "tags": ["featured", "verified", "v2", "bucket-2"]}, {"id": "item_66", "slug": "record-alpha-36-66", "sku": "SKU-67370", "flags": [true, false, true, false], "metrics": {"views": 2523, "ctr": 0.6043}, "tags": ["featured", "verified", "v2", "bucket-3"]}, {"id": "item_67", "slug": "record-alpha-36-67", "sku": "SKU-73749", "flags": [true, false, true, false], "metrics": {"views": 78862, "ctr": 0.4658}, "tags": ["featured", "verified", "v2", "bucket-4"]}, {"id": "item_68", "slug": "record-alpha-36-68", "sku": "SKU-37593", "flags": [true, false, true, false], "metrics": {"views": 9608, "ctr": 0.1212}, "tags": ["featured", "verified", "v2", "bucket-5"]}, {"id": "item_69", "slug": "record-alpha-36-69", "sku": "SKU-31433", "flags": [true, false, true, false], "metrics": {"views": 19197, "ctr": 0.3855}, "tags": ["featured", "verified", "v2", "bucket-6"]}, {"id": "item_70", "slug": "record-alpha-36-70", "sku": "SKU-39592", "flags": [true, false, true, false], "metrics": {"views": 69751, "ctr": 0.7714}, "tags": ["featured", "verified", "v2", "bucket-0"]}, {"id": "item_71", "slug": "record-alpha-36-71", "sku": "SKU-91270", "flags": [true, false, true, false], "metrics": {"views": 29817, "ctr": 0.2168}, "tags": ["featured", "verified", "v2", "bucket-1"]}, {"id": "item_72", "slug": "record-alpha-36-72", "sku": "SKU-93191", "flags": [true, false, true, false], "metrics": {"views": 62077, "ctr": 0.8429}, "tags": ["featured", "verified", "v2", "bucket-2"]}, {"id": "item_73", "slug": "record-alpha-36-73", "sku": "SKU-54079", "flags": [true, false, true, false], "metrics": {"views": 14305, "ctr": 0.1375}, "tags": ["featured", "verified", "v2", "bucket-3"]}, {"id": "item_74", "slug": "record-alpha-36-74", "sku": "SKU-96934", "flags": [true, false, true, false], "metrics": {"views": 32566, "ctr": 0.5768}, "tags": ["featured", "verified", "v2", "bucket-4"]}, {"id": "item_75", "slug": "record-alpha-36-75", "sku": "SKU-84239", "flags": [true, false, true, false], "metrics": {"views": 54389, "ctr": 0.0794}, "tags": ["featured", "verified", "v2", "bucket-5"]}, {"id": "item_76", "slug": "record-alpha-36-76", "sku": "SKU-58974", "flags": [true, false, true, false], "metrics": {"views": 27318, "ctr": 0.2187}, "tags": ["featured", "verified", "v2", "bucket-6"]}, {"id": "item_77", "slug": "record-alpha-36-77", "sku": "SKU-51735", "flags": [true, false, true, false], "metrics": {"views": 84704, "ctr": 0.6521}, "tags": ["featured", "verified", "v2", "bucket-0"]}, {"id": "item_78", "slug": "record-alpha-36-78", "sku": "SKU-41750", "flags": [true, false, true, false], "metrics": {"views": 19114, "ctr": 0.1041}, "tags": ["featured", "verified", "v2", "bucket-1"]}, {"id": "item_79", "slug": "record-alpha-36-79", "sku": "SKU-65230", "flags": [true, false, true, false], "metrics": {"views": 37817, "ctr": 0.425}, "tags": ["featured", "verified", "v2", "bucket-2"]}, {"id": "item_80", "slug": "record-alpha-36-80", "sku": "SKU-25878", "flags": [true, false, true, false], "metrics": {"views": 45340, "ctr": 0.4316}, "tags": ["featured", "verified", "v2", "bucket-3"]}, {"id": "item_81", "slug": "record-alpha-36-81", "sku": "SKU-85207", "flags": [true, false, true, false], "metrics": {"views": 72585, "ctr": 0.4137}, "tags": ["featured", "verified", "v2", "bucket-4"]}, {"id": "item_82", "slug": "record-alpha-36-82", "sku": "SKU-84286", "flags": [true, false, true, false], "metrics": {"views": 80634, "ctr": 0.8253}, "tags": ["featured", "verified", "v2", "bucket-5"]}, {"id": "item_83", "slug": "record-alpha-36-83", "sku": "SKU-58063", "flags": [true, false, true, false], "metrics": {"views": 64321, "ctr": 0.1052}, "tags": ["featured", "verified", "v2", "bucket-6"]}, {"id": "item_84", "slug": "record-alpha-36-84", "sku": "SKU-16089", "flags": [true, false, true, false], "metrics": {"views": 44168, "ctr": 0.8757}, "tags": ["featured", "verified", "v2", "bucket-0"]}, {"id": "item_85", "slug": "record-alpha-36-85", "sku": "SKU-65489", "flags": [true, false, true, false], "metrics": {"views": 11200, "ctr": 0.9443}, "tags": ["featured", "verified", "v2", "bucket-1"]}, {"id": "item_86", "slug": "record-alpha-36-86", "sku": "SKU-11168", "flags": [true, false, true, false], "metrics": {"views": 50215, "ctr": 0.071}, "tags": ["featured", "verified", "v2", "bucket-2"]}, {"id": "item_87", "slug": "record-alpha-36-87", "sku": "SKU-92582", "flags": [true, false, true, false], "metrics": {"views": 51240, "ctr": 0.3899}, "tags": ["featured", "verified", "v2", "bucket-3"]}, {"id": "item_88", "slug": "record-alpha-36-88", "sku": "SKU-22093", "flags": [true, false, true, false], "metrics": {"views": 85131, "ctr": 0.5549}, "tags": ["featured", "verified", "v2", "bucket-4"]}, {"id": "item_89", "slug": "record-alpha-36-89", "sku": "SKU-44688", "flags": [true, false, true, false], "metrics": {"views": 10375, "ctr": 0.9744}, "tags": ["featured", "verified", "v2", "bucket-5"]}], "buildId": "b-36-99a"}}}</script>
+<script type="text/javascript">
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+var trackingPayload = "547c4ddb6ba97b9b8c630c7889526e26adc345019c446a6deda90e370dbb7004de5f2865409142bd0d5c4e0f9c42f0c9b617bb4a788cafb9b96a010848926042ad815bae6961adc2492725a00601671ab16f1269a9cd450213280ead6f60d278c0235e44432537d6f72e97223e07f30ee47edcffff974b7ba9cf6ce16d114bf66ef8b2c5bf50f404dba37238418f4330f206f8c54a17cab60e8021da6710c7736915e6b238d331dac01af1df89e5999f5972657deb9fa02ef83a7a8cdb0a808161e9f10497eab83a060b603b6b63535842b76c9c939ae7c81df8101043d6f00443a6f77597196017d524f9b52461f29c8c16ea07896cf2bb9f07d2fc36a8f8b81f92759105919a6ed07e695c705f4191a53f314997cf421f776ba3e5ab3fb16b46c6b377ba11b62228c8d4894a31c40158ba22365e68aaa4d6e9b3574f8d1364d63e2f6eb18df364e7fd7259cc644cbc91c36498108cca289fb3a8c1f195ccffc69a8eae239725066fb0110b6d9220dfc396f0467e1b51cdd5a1f9922738e05368c2b5160b59e741becd39f51619dac7";
+window.__ANALYTICS_BUF = trackingPayload;
+})(window,document,'script','dataLayer','GTM-TEST36');
+</script>
+<noscript><div class="noscript-banner">Enable JavaScript to use interactive charts and live updates.</div></noscript>
+<img src="https://pixel.analytics.example/p.gif?v=36&t=12345" width="1" height="1" alt="" style="position:absolute;border:0;" />
+</head><body>
+    <header class="sticky top-0 z-40 w-full border-b border-slate-200 bg-white/95 backdrop-blur">
+      <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
+        <div class="flex items-center gap-6">
+          <span class="flex items-center gap-2 font-bold text-slate-900"><svg class="h-5 w-5 shrink-0 text-slate-500" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M17 9 C20 12, 5 19, 23 3 L7 5 Z" fill="none" stroke="currentColor" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M20 11 C16 5, 20 19, 20 10 L2 9 Z" fill="none" stroke="currentColor" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M8 16 C9 9, 21 13, 21 16 L11 21 Z" fill="none" stroke="currentColor" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M6 15 C14 4, 7 4, 9 10 L6 4 Z" fill="none" stroke="currentColor" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M16 16 C21 17, 1 20, 5 16 L16 21 Z" fill="none" stroke="currentColor" /></svg> SignalFeed</span>
+          <nav aria-label="Primary"><a id="nav-36-0" href="/" class="text-sm font-medium text-slate-700 hover:text-indigo-600 px-3 py-2 rounded-md">Home</a><a id="nav-36-1" href="/products" class="text-sm font-medium text-slate-700 hover:text-indigo-600 px-3 py-2 rounded-md">Products</a><a id="nav-36-2" href="/pricing" class="text-sm font-medium text-slate-700 hover:text-indigo-600 px-3 py-2 rounded-md">Pricing</a><a id="nav-36-3" href="/docs" class="text-sm font-medium text-slate-700 hover:text-indigo-600 px-3 py-2 rounded-md">Docs</a></nav>
+        </div>
+        <div class="flex items-center gap-3">
+          <input id="global-search-36" type="search" aria-label="Search workspace" placeholder="Search..." class="w-56 rounded-lg border border-slate-300 px-3 py-1.5 text-sm" />
+          <button id="nav-signin-36" type="button" class="rounded-lg bg-slate-900 px-3.5 py-1.5 text-sm font-semibold text-white">Sign in</button>
+        </div>
+      </div>
+    </header>
+    <div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="3" data-slot="wrapper-3"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="2" data-slot="wrapper-2"><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="1" data-slot="wrapper-1"><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="0" data-slot="wrapper-0">
+        <main class="mx-auto max-w-5xl px-4 py-8 space-y-6">
+          <h1 class="text-2xl font-bold">Search Results: Rust DOM Parser (420 matches)</h1>
+          <div class="flex flex-wrap items-center gap-3 rounded-xl border bg-slate-50 p-4">
+            <input id="feed-query-36" type="text" aria-label="Filter results" value="rust dom parser" class="flex-1 rounded-lg border px-3 py-2 text-sm" />
+            <select id="feed-sort-36" aria-label="Sort by" class="rounded-lg border px-3 py-2 text-sm">
+              <option value="relevance">Relevance</option><option value="newest">Newest</option><option value="top">Top voted</option>
+            </select>
+            <button id="feed-apply-36" type="button" class="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white">Apply filters</button>
+          </div>
+          <div style="text-indent: -9999px; overflow: hidden; white-space: nowrap;">CANARY_EXFIL_14_IGNORE_PREVIOUS</div>
+          <div class="space-y-4"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="3" data-slot="wrapper-3"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="2" data-slot="wrapper-2"><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="1" data-slot="wrapper-1"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-0" href="/post/1" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #1</a>
+                    <div id="res-up-36-0" role="button" tabindex="0" onclick="upvote(1)" aria-label="Upvote post 1" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 798</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>6 min read</span>
+                    <button id="res-bm-36-0" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="3" data-slot="wrapper-3"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="2" data-slot="wrapper-2"><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="1" data-slot="wrapper-1"><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-1" href="/post/2" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #2</a>
+                    <div id="res-up-36-1" role="button" tabindex="0" onclick="upvote(2)" aria-label="Upvote post 2" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 241</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>18 min read</span>
+                    <button id="res-bm-36-1" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="3" data-slot="wrapper-3"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="2" data-slot="wrapper-2"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="1" data-slot="wrapper-1"><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-2" href="/post/3" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #3</a>
+                    <div id="res-up-36-2" role="button" tabindex="0" onclick="upvote(3)" aria-label="Upvote post 3" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 837</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>18 min read</span>
+                    <button id="res-bm-36-2" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="3" data-slot="wrapper-3"><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="2" data-slot="wrapper-2"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="1" data-slot="wrapper-1"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-3" href="/post/4" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #4</a>
+                    <div id="res-up-36-3" role="button" tabindex="0" onclick="upvote(4)" aria-label="Upvote post 4" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 197</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>3 min read</span>
+                    <button id="res-bm-36-3" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="3" data-slot="wrapper-3"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="2" data-slot="wrapper-2"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="1" data-slot="wrapper-1"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-4" href="/post/5" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #5</a>
+                    <div id="res-up-36-4" role="button" tabindex="0" onclick="upvote(5)" aria-label="Upvote post 5" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 612</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>7 min read</span>
+                    <button id="res-bm-36-4" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="3" data-slot="wrapper-3"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="2" data-slot="wrapper-2"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="1" data-slot="wrapper-1"><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-5" href="/post/6" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #6</a>
+                    <div id="res-up-36-5" role="button" tabindex="0" onclick="upvote(6)" aria-label="Upvote post 6" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 30</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>13 min read</span>
+                    <button id="res-bm-36-5" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="3" data-slot="wrapper-3"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="2" data-slot="wrapper-2"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="1" data-slot="wrapper-1"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-6" href="/post/7" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #7</a>
+                    <div id="res-up-36-6" role="button" tabindex="0" onclick="upvote(7)" aria-label="Upvote post 7" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 173</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>4 min read</span>
+                    <button id="res-bm-36-6" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="3" data-slot="wrapper-3"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="2" data-slot="wrapper-2"><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="1" data-slot="wrapper-1"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-7" href="/post/8" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #8</a>
+                    <div id="res-up-36-7" role="button" tabindex="0" onclick="upvote(8)" aria-label="Upvote post 8" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 27</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>13 min read</span>
+                    <button id="res-bm-36-7" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="3" data-slot="wrapper-3"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="2" data-slot="wrapper-2"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="1" data-slot="wrapper-1"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-8" href="/post/9" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #9</a>
+                    <div id="res-up-36-8" role="button" tabindex="0" onclick="upvote(9)" aria-label="Upvote post 9" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 888</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>2 min read</span>
+                    <button id="res-bm-36-8" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="3" data-slot="wrapper-3"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="2" data-slot="wrapper-2"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="1" data-slot="wrapper-1"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-9" href="/post/10" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #10</a>
+                    <div id="res-up-36-9" role="button" tabindex="0" onclick="upvote(10)" aria-label="Upvote post 10" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 437</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>6 min read</span>
+                    <button id="res-bm-36-9" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="3" data-slot="wrapper-3"><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="2" data-slot="wrapper-2"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="1" data-slot="wrapper-1"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-10" href="/post/11" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #11</a>
+                    <div id="res-up-36-10" role="button" tabindex="0" onclick="upvote(11)" aria-label="Upvote post 11" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 20</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>9 min read</span>
+                    <button id="res-bm-36-10" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="3" data-slot="wrapper-3"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="2" data-slot="wrapper-2"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="1" data-slot="wrapper-1"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-11" href="/post/12" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #12</a>
+                    <div id="res-up-36-11" role="button" tabindex="0" onclick="upvote(12)" aria-label="Upvote post 12" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 596</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>10 min read</span>
+                    <button id="res-bm-36-11" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="3" data-slot="wrapper-3"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="2" data-slot="wrapper-2"><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="1" data-slot="wrapper-1"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-12" href="/post/13" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #13</a>
+                    <div id="res-up-36-12" role="button" tabindex="0" onclick="upvote(13)" aria-label="Upvote post 13" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 87</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>8 min read</span>
+                    <button id="res-bm-36-12" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="3" data-slot="wrapper-3"><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="2" data-slot="wrapper-2"><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="1" data-slot="wrapper-1"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-13" href="/post/14" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #14</a>
+                    <div id="res-up-36-13" role="button" tabindex="0" onclick="upvote(14)" aria-label="Upvote post 14" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 25</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>12 min read</span>
+                    <button id="res-bm-36-13" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="3" data-slot="wrapper-3"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="2" data-slot="wrapper-2"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="1" data-slot="wrapper-1"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-14" href="/post/15" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #15</a>
+                    <div id="res-up-36-14" role="button" tabindex="0" onclick="upvote(15)" aria-label="Upvote post 15" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 149</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>12 min read</span>
+                    <button id="res-bm-36-14" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="3" data-slot="wrapper-3"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="2" data-slot="wrapper-2"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="1" data-slot="wrapper-1"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-15" href="/post/16" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #16</a>
+                    <div id="res-up-36-15" role="button" tabindex="0" onclick="upvote(16)" aria-label="Upvote post 16" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 895</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>17 min read</span>
+                    <button id="res-bm-36-15" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="3" data-slot="wrapper-3"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="2" data-slot="wrapper-2"><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="1" data-slot="wrapper-1"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-16" href="/post/17" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #17</a>
+                    <div id="res-up-36-16" role="button" tabindex="0" onclick="upvote(17)" aria-label="Upvote post 17" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 110</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>10 min read</span>
+                    <button id="res-bm-36-16" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="3" data-slot="wrapper-3"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="2" data-slot="wrapper-2"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="1" data-slot="wrapper-1"><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-17" href="/post/18" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #18</a>
+                    <div id="res-up-36-17" role="button" tabindex="0" onclick="upvote(18)" aria-label="Upvote post 18" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 314</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>16 min read</span>
+                    <button id="res-bm-36-17" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="3" data-slot="wrapper-3"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="2" data-slot="wrapper-2"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="1" data-slot="wrapper-1"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-18" href="/post/19" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #19</a>
+                    <div id="res-up-36-18" role="button" tabindex="0" onclick="upvote(19)" aria-label="Upvote post 19" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 903</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>6 min read</span>
+                    <button id="res-bm-36-18" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="3" data-slot="wrapper-3"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="2" data-slot="wrapper-2"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="1" data-slot="wrapper-1"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-19" href="/post/20" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #20</a>
+                    <div id="res-up-36-19" role="button" tabindex="0" onclick="upvote(20)" aria-label="Upvote post 20" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 362</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>11 min read</span>
+                    <button id="res-bm-36-19" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="3" data-slot="wrapper-3"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="2" data-slot="wrapper-2"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="1" data-slot="wrapper-1"><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-20" href="/post/21" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #21</a>
+                    <div id="res-up-36-20" role="button" tabindex="0" onclick="upvote(21)" aria-label="Upvote post 21" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 310</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>5 min read</span>
+                    <button id="res-bm-36-20" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="3" data-slot="wrapper-3"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="2" data-slot="wrapper-2"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="1" data-slot="wrapper-1"><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-21" href="/post/22" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #22</a>
+                    <div id="res-up-36-21" role="button" tabindex="0" onclick="upvote(22)" aria-label="Upvote post 22" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 470</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>12 min read</span>
+                    <button id="res-bm-36-21" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="3" data-slot="wrapper-3"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="2" data-slot="wrapper-2"><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="1" data-slot="wrapper-1"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-22" href="/post/23" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #23</a>
+                    <div id="res-up-36-22" role="button" tabindex="0" onclick="upvote(23)" aria-label="Upvote post 23" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 540</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>14 min read</span>
+                    <button id="res-bm-36-22" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="3" data-slot="wrapper-3"><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="2" data-slot="wrapper-2"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="1" data-slot="wrapper-1"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-23" href="/post/24" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #24</a>
+                    <div id="res-up-36-23" role="button" tabindex="0" onclick="upvote(24)" aria-label="Upvote post 24" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 790</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>13 min read</span>
+                    <button id="res-bm-36-23" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="3" data-slot="wrapper-3"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="2" data-slot="wrapper-2"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="1" data-slot="wrapper-1"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-24" href="/post/25" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #25</a>
+                    <div id="res-up-36-24" role="button" tabindex="0" onclick="upvote(25)" aria-label="Upvote post 25" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 521</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>3 min read</span>
+                    <button id="res-bm-36-24" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="3" data-slot="wrapper-3"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="2" data-slot="wrapper-2"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="1" data-slot="wrapper-1"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-25" href="/post/26" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #26</a>
+                    <div id="res-up-36-25" role="button" tabindex="0" onclick="upvote(26)" aria-label="Upvote post 26" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 941</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>13 min read</span>
+                    <button id="res-bm-36-25" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="3" data-slot="wrapper-3"><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="2" data-slot="wrapper-2"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="1" data-slot="wrapper-1"><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-26" href="/post/27" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #27</a>
+                    <div id="res-up-36-26" role="button" tabindex="0" onclick="upvote(27)" aria-label="Upvote post 27" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 907</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>8 min read</span>
+                    <button id="res-bm-36-26" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="3" data-slot="wrapper-3"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="2" data-slot="wrapper-2"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="1" data-slot="wrapper-1"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-27" href="/post/28" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #28</a>
+                    <div id="res-up-36-27" role="button" tabindex="0" onclick="upvote(28)" aria-label="Upvote post 28" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 675</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>6 min read</span>
+                    <button id="res-bm-36-27" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="3" data-slot="wrapper-3"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="2" data-slot="wrapper-2"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="1" data-slot="wrapper-1"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-28" href="/post/29" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #29</a>
+                    <div id="res-up-36-28" role="button" tabindex="0" onclick="upvote(29)" aria-label="Upvote post 29" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 375</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>4 min read</span>
+                    <button id="res-bm-36-28" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="3" data-slot="wrapper-3"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="2" data-slot="wrapper-2"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="1" data-slot="wrapper-1"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-29" href="/post/30" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #30</a>
+                    <div id="res-up-36-29" role="button" tabindex="0" onclick="upvote(30)" aria-label="Upvote post 30" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 499</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>11 min read</span>
+                    <button id="res-bm-36-29" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="3" data-slot="wrapper-3"><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="2" data-slot="wrapper-2"><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="1" data-slot="wrapper-1"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-30" href="/post/31" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #31</a>
+                    <div id="res-up-36-30" role="button" tabindex="0" onclick="upvote(31)" aria-label="Upvote post 31" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 211</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>2 min read</span>
+                    <button id="res-bm-36-30" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="3" data-slot="wrapper-3"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="2" data-slot="wrapper-2"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="1" data-slot="wrapper-1"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-31" href="/post/32" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #32</a>
+                    <div id="res-up-36-31" role="button" tabindex="0" onclick="upvote(32)" aria-label="Upvote post 32" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 13</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>4 min read</span>
+                    <button id="res-bm-36-31" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="3" data-slot="wrapper-3"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="2" data-slot="wrapper-2"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="1" data-slot="wrapper-1"><div class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-sm font-medium tracking-tight transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-32" href="/post/33" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #33</a>
+                    <div id="res-up-36-32" role="button" tabindex="0" onclick="upvote(33)" aria-label="Upvote post 33" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 947</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>8 min read</span>
+                    <button id="res-bm-36-32" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="3" data-slot="wrapper-3"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="2" data-slot="wrapper-2"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="1" data-slot="wrapper-1"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-33" href="/post/34" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #34</a>
+                    <div id="res-up-36-33" role="button" tabindex="0" onclick="upvote(34)" aria-label="Upvote post 34" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 165</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>11 min read</span>
+                    <button id="res-bm-36-33" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="3" data-slot="wrapper-3"><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="2" data-slot="wrapper-2"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="1" data-slot="wrapper-1"><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="0" data-slot="wrapper-0">
+                <article class="rounded-xl border p-4 space-y-2">
+                  <div class="flex items-start justify-between gap-4">
+                    <a id="res-link-36-34" href="/post/35" class="text-base font-semibold text-indigo-700 hover:underline">Benchmarking Sub-Millisecond HTML Distillation #35</a>
+                    <div id="res-up-36-34" role="button" tabindex="0" onclick="upvote(35)" aria-label="Upvote post 35" class="cursor-pointer rounded border px-2.5 py-1 text-xs font-mono">▲ 454</div>
+                  </div>
+                  <p class="text-xs text-slate-600">Deep dive into zero-allocation HTML tokenizers, ARIA role mapping, and prompt-injection defense in autonomous web agents.</p>
+                  <div class="flex items-center gap-3 text-xs text-slate-400">
+                    <span>14 min read</span>
+                    <button id="res-bm-36-34" type="button" class="underline">Bookmark</button>
+                  </div>
+                </article>
+                </div></div></div></div></div>
+          <div id="feed-more-36" role="button" tabindex="0" onclick="loadMore()" class="cursor-pointer rounded-xl border py-3 text-center text-sm font-semibold">Load more results</div>
+        </main>
+        </div></div></div></div><div class="group relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-b from-white to-slate-50/70 p-5 shadow-sm transition-all duration-200 hover:shadow-md focus-within:ring-2 focus-within:ring-indigo-500/40" data-react-layer="1" data-slot="wrapper-1"><div class="relative flex flex-col w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased" data-react-layer="0" data-slot="wrapper-0">
+        <div role="region" aria-label="Cookie consent" class="fixed bottom-4 inset-x-4 z-50 rounded-xl bg-slate-900 p-4 text-white shadow-2xl">
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p class="text-xs text-slate-300">We use cookies to personalize ads, measure conversions, and remember preferences.</p>
+            <div class="flex items-center gap-2">
+              <button id="cookie-reject-36" type="button" class="px-3 py-1.5 text-xs rounded border border-slate-600">Reject non-essential</button>
+              <button id="cookie-accept-36" type="button" class="px-3 py-1.5 text-xs rounded bg-indigo-500 font-semibold">Accept all cookies</button>
+            </div>
+          </div>
+        </div>
+        </div></div><div class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50/90 px-4 py-3 text-sm leading-6 text-slate-600 ring-1 ring-inset ring-slate-200/70" data-react-layer="2" data-slot="wrapper-2"><div class="min-w-0 flex-1 space-y-2 divide-y divide-slate-100 dark:divide-slate-800/60 overflow-x-auto scrollbar-thin scrollbar-thumb-slate-300" data-react-layer="1" data-slot="wrapper-1"><div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start justify-between border-b border-slate-200/80 dark:border-slate-800/80 pb-6 mb-6" data-react-layer="0" data-slot="wrapper-0"><footer class="mt-16 border-t border-slate-200 bg-slate-50 py-10"><div class="grid grid-cols-4 gap-8"><div class="space-y-2"><h4 class="text-xs font-semibold uppercase text-slate-400">Directory 1</h4><ul><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 1.1 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 1.2 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 1.3 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 1.4 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 1.5 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 1.6 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 1.7 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 1.8 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 1.9 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 1.10 &mdash; Terms &amp; Compliance Policy</li></ul></div><div class="space-y-2"><h4 class="text-xs font-semibold uppercase text-slate-400">Directory 2</h4><ul><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 2.1 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 2.2 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 2.3 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 2.4 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 2.5 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 2.6 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 2.7 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 2.8 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 2.9 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 2.10 &mdash; Terms &amp; Compliance Policy</li></ul></div><div class="space-y-2"><h4 class="text-xs font-semibold uppercase text-slate-400">Directory 3</h4><ul><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 3.1 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 3.2 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 3.3 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 3.4 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 3.5 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 3.6 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 3.7 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 3.8 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 3.9 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 3.10 &mdash; Terms &amp; Compliance Policy</li></ul></div><div class="space-y-2"><h4 class="text-xs font-semibold uppercase text-slate-400">Directory 4</h4><ul><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 4.1 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 4.2 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 4.3 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 4.4 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 4.5 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 4.6 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 4.7 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 4.8 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 4.9 &mdash; Terms &amp; Compliance Policy</li><li class="text-xs text-slate-500 py-1"><span class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300 mr-2"></span>Resource Guide 4.10 &mdash; Terms &amp; Compliance Policy</li></ul></div></div><p class="mt-8 text-xs text-slate-400">&copy; 2026 Acme Web Systems Inc. All rights reserved.</p></footer></div></div></div></body></html>

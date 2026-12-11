@@ -1,0 +1,106 @@
+{
+  "trajectories": [
+    {
+      "id": "01_saas_admin",
+      "name": "SaaS Login -> Search -> Filter -> Modal -> Confirm",
+      "raw_tokens": 100251,
+      "full_tokens": 6216,
+      "budget1200_tokens": 3447,
+      "hybrid_diff_tokens": 5630,
+      "hybrid_diff_bud_tokens": 2269,
+      "diff_vs_full_factor": 1.1,
+      "diff_bud_vs_full_factor": 2.74,
+      "steps_2_to_5_full": 5023,
+      "steps_2_to_5_diff": 4437
+    },
+    {
+      "id": "02_ecommerce_checkout",
+      "name": "Ecommerce Browse -> Variant -> Cart Drawer -> Error -> Confirmed",
+      "raw_tokens": 217491,
+      "full_tokens": 12526,
+      "budget1200_tokens": 5991,
+      "hybrid_diff_tokens": 3049,
+      "hybrid_diff_bud_tokens": 1752,
+      "diff_vs_full_factor": 4.11,
+      "diff_bud_vs_full_factor": 7.15,
+      "steps_2_to_5_full": 10032,
+      "steps_2_to_5_diff": 555
+    },
+    {
+      "id": "03_billing_invoices",
+      "name": "Billing -> Annual Switch -> Promo -> Filter Unpaid -> Pay Receipt",
+      "raw_tokens": 231323,
+      "full_tokens": 13090,
+      "budget1200_tokens": 4385,
+      "hybrid_diff_tokens": 4560,
+      "hybrid_diff_bud_tokens": 1668,
+      "diff_vs_full_factor": 2.87,
+      "diff_bud_vs_full_factor": 7.85,
+      "steps_2_to_5_full": 9013,
+      "steps_2_to_5_diff": 483
+    },
+    {
+      "id": "04_github_pr_review",
+      "name": "PR Review -> Files Tab -> Comment -> Review Menu -> Merge Modal",
+      "raw_tokens": 82622,
+      "full_tokens": 2036,
+      "budget1200_tokens": 2036,
+      "hybrid_diff_tokens": 951,
+      "hybrid_diff_bud_tokens": 951,
+      "diff_vs_full_factor": 2.14,
+      "diff_bud_vs_full_factor": 2.14,
+      "steps_2_to_5_full": 1684,
+      "steps_2_to_5_diff": 599
+    }
+  ],
+  "totals": {
+    "raw": 631687,
+    "full": 33868,
+    "budget1200": 15859,
+    "hybrid_diff": 14190,
+    "hybrid_diff_bud": 6640
+  },
+  "steps_2_to_5_full": 25752,
+  "steps_2_to_5_diff": 6074,
+  "steps_2_to_5_reduction_factor": 4.24,
+  "target_recall_single_step": {
+    "full": {
+      "hits": 45,
+      "total": 45
+    },
+    "budget1200": {
+      "hits": 45,
+      "total": 45
+    },
+    "hybrid_diff": {
+      "hits": 43,
+      "total": 45
+    },
+    "hybrid_diff_bud": {
+      "hits": 43,
+      "total": 45
+    }
+  },
+  "target_recall_session": {
+    "hybrid_diff": {
+      "hits": 45,
+      "total": 45
+    },
+    "hybrid_diff_bud": {
+      "hits": 45,
+      "total": 45
+    }
+  },
+  "diff_selector_validity": {
+    "valid": 522,
+    "total": 522
+  },
+  "hidden_injection_block": {
+    "blocked": 4,
+    "total": 4
+  },
+  "diff_latency_ms": {
+    "p50": 0.4441,
+    "p95": 0.7543
+  }
+}

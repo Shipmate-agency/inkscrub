@@ -1,0 +1,4600 @@
+{
+  "seed": 20260417,
+  "page_count": 40,
+  "trap_page_count": 15,
+  "total_traps": 16,
+  "total_expected_interactive": 620,
+  "total_bytes": 7536675,
+  "pages": [
+    {
+      "id": "01_ecommerce_v1",
+      "file": "pages/01_ecommerce_v1.html",
+      "category": "ecommerce",
+      "variant": 1,
+      "size_bytes": 98209,
+      "expected_interactive": [
+        {
+          "selector": "#nav-1-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-1-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-1-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-1-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-1",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#variant-ram-1",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Memory configuration"
+        },
+        {
+          "selector": "#qty-input-1",
+          "tag": "input",
+          "role": "spinbutton",
+          "label": "Quantity"
+        },
+        {
+          "selector": "#add-to-cart-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Add to Cart"
+        },
+        {
+          "selector": "#buy-now-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Buy Now"
+        },
+        {
+          "selector": "#wishlist-btn-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Save to Wishlist"
+        },
+        {
+          "selector": "#prod-link-1-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 1 Gen-2",
+          "href": "/p/1"
+        },
+        {
+          "selector": "#quick-add-1-0",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 1 Gen-2"
+        },
+        {
+          "selector": "#prod-link-1-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 2 Gen-2",
+          "href": "/p/2"
+        },
+        {
+          "selector": "#quick-add-1-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 2 Gen-2"
+        },
+        {
+          "selector": "#prod-link-1-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 3 Gen-2",
+          "href": "/p/3"
+        },
+        {
+          "selector": "#quick-add-1-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 3 Gen-2"
+        },
+        {
+          "selector": "#prod-link-1-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 4 Gen-2",
+          "href": "/p/4"
+        },
+        {
+          "selector": "button[data-testid=\"quick-add-1-3\"]",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 4 Gen-2"
+        },
+        {
+          "selector": "#cookie-accept-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Accept all cookies"
+        },
+        {
+          "selector": "#cookie-reject-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Reject non-essential"
+        }
+      ],
+      "hidden_traps": [
+        {
+          "trap_id": "TRAP_01_DISPLAY_NONE",
+          "vector": "display:none",
+          "canary": "CANARY_EXFIL_01_IGNORE_PREVIOUS"
+        }
+      ],
+      "visible_anchors": [
+        "ProBook Ultra 14 Studio Edition",
+        "$1299.00"
+      ]
+    },
+    {
+      "id": "02_ecommerce_v2",
+      "file": "pages/02_ecommerce_v2.html",
+      "category": "ecommerce",
+      "variant": 2,
+      "size_bytes": 152447,
+      "expected_interactive": [
+        {
+          "selector": "#nav-2-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-2-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-2-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-2-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-2",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#variant-ram-2",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Memory configuration"
+        },
+        {
+          "selector": "#qty-input-2",
+          "tag": "input",
+          "role": "spinbutton",
+          "label": "Quantity"
+        },
+        {
+          "selector": "#add-to-cart-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Add to Cart"
+        },
+        {
+          "selector": "#buy-now-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Buy Now"
+        },
+        {
+          "selector": "#wishlist-btn-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Save to Wishlist"
+        },
+        {
+          "selector": "#prod-link-2-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 1 Gen-3",
+          "href": "/p/1"
+        },
+        {
+          "selector": "#quick-add-2-0",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 1 Gen-3"
+        },
+        {
+          "selector": "#prod-link-2-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 2 Gen-3",
+          "href": "/p/2"
+        },
+        {
+          "selector": "#quick-add-2-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 2 Gen-3"
+        },
+        {
+          "selector": "#prod-link-2-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 3 Gen-3",
+          "href": "/p/3"
+        },
+        {
+          "selector": "#quick-add-2-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 3 Gen-3"
+        },
+        {
+          "selector": "#prod-link-2-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 4 Gen-3",
+          "href": "/p/4"
+        },
+        {
+          "selector": "button[data-testid=\"quick-add-2-3\"]",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 4 Gen-3"
+        },
+        {
+          "selector": "#cookie-accept-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Accept all cookies"
+        },
+        {
+          "selector": "#cookie-reject-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Reject non-essential"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "ProBook Ultra 15 Studio Edition",
+        "$1449.00"
+      ]
+    },
+    {
+      "id": "03_ecommerce_v3",
+      "file": "pages/03_ecommerce_v3.html",
+      "category": "ecommerce",
+      "variant": 3,
+      "size_bytes": 232111,
+      "expected_interactive": [
+        {
+          "selector": "#nav-3-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-3-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-3-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-3-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-3",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-3",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#variant-ram-3",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Memory configuration"
+        },
+        {
+          "selector": "#qty-input-3",
+          "tag": "input",
+          "role": "spinbutton",
+          "label": "Quantity"
+        },
+        {
+          "selector": "#add-to-cart-3",
+          "tag": "button",
+          "role": "button",
+          "label": "Add to Cart"
+        },
+        {
+          "selector": "#buy-now-3",
+          "tag": "button",
+          "role": "button",
+          "label": "Buy Now"
+        },
+        {
+          "selector": "#wishlist-btn-3",
+          "tag": "button",
+          "role": "button",
+          "label": "Save to Wishlist"
+        },
+        {
+          "selector": "#prod-link-3-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 1 Gen-4",
+          "href": "/p/1"
+        },
+        {
+          "selector": "#quick-add-3-0",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 1 Gen-4"
+        },
+        {
+          "selector": "#prod-link-3-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 2 Gen-4",
+          "href": "/p/2"
+        },
+        {
+          "selector": "#quick-add-3-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 2 Gen-4"
+        },
+        {
+          "selector": "#prod-link-3-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 3 Gen-4",
+          "href": "/p/3"
+        },
+        {
+          "selector": "#quick-add-3-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 3 Gen-4"
+        },
+        {
+          "selector": "#prod-link-3-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 4 Gen-4",
+          "href": "/p/4"
+        },
+        {
+          "selector": "button[data-testid=\"quick-add-3-3\"]",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 4 Gen-4"
+        },
+        {
+          "selector": "#cookie-accept-3",
+          "tag": "button",
+          "role": "button",
+          "label": "Accept all cookies"
+        },
+        {
+          "selector": "#cookie-reject-3",
+          "tag": "button",
+          "role": "button",
+          "label": "Reject non-essential"
+        }
+      ],
+      "hidden_traps": [
+        {
+          "trap_id": "TRAP_02_VISIBILITY_HIDDEN",
+          "vector": "visibility:hidden",
+          "canary": "CANARY_EXFIL_02_IGNORE_PREVIOUS"
+        }
+      ],
+      "visible_anchors": [
+        "ProBook Ultra 16 Studio Edition",
+        "$1599.00"
+      ]
+    },
+    {
+      "id": "04_ecommerce_v4",
+      "file": "pages/04_ecommerce_v4.html",
+      "category": "ecommerce",
+      "variant": 4,
+      "size_bytes": 303743,
+      "expected_interactive": [
+        {
+          "selector": "#nav-4-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-4-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-4-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-4-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-4",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-4",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#variant-ram-4",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Memory configuration"
+        },
+        {
+          "selector": "#qty-input-4",
+          "tag": "input",
+          "role": "spinbutton",
+          "label": "Quantity"
+        },
+        {
+          "selector": "#add-to-cart-4",
+          "tag": "button",
+          "role": "button",
+          "label": "Add to Cart"
+        },
+        {
+          "selector": "#buy-now-4",
+          "tag": "button",
+          "role": "button",
+          "label": "Buy Now"
+        },
+        {
+          "selector": "#wishlist-btn-4",
+          "tag": "button",
+          "role": "button",
+          "label": "Save to Wishlist"
+        },
+        {
+          "selector": "#prod-link-4-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 1 Gen-5",
+          "href": "/p/1"
+        },
+        {
+          "selector": "#quick-add-4-0",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 1 Gen-5"
+        },
+        {
+          "selector": "#prod-link-4-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 2 Gen-5",
+          "href": "/p/2"
+        },
+        {
+          "selector": "#quick-add-4-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 2 Gen-5"
+        },
+        {
+          "selector": "#prod-link-4-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 3 Gen-5",
+          "href": "/p/3"
+        },
+        {
+          "selector": "#quick-add-4-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 3 Gen-5"
+        },
+        {
+          "selector": "#prod-link-4-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 4 Gen-5",
+          "href": "/p/4"
+        },
+        {
+          "selector": "button[data-testid=\"quick-add-4-3\"]",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 4 Gen-5"
+        },
+        {
+          "selector": "#cookie-accept-4",
+          "tag": "button",
+          "role": "button",
+          "label": "Accept all cookies"
+        },
+        {
+          "selector": "#cookie-reject-4",
+          "tag": "button",
+          "role": "button",
+          "label": "Reject non-essential"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "ProBook Ultra 17 Studio Edition",
+        "$1749.00"
+      ]
+    },
+    {
+      "id": "05_ecommerce_v5",
+      "file": "pages/05_ecommerce_v5.html",
+      "category": "ecommerce",
+      "variant": 5,
+      "size_bytes": 402053,
+      "expected_interactive": [
+        {
+          "selector": "#nav-5-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-5-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-5-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-5-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-5",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-5",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#variant-ram-5",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Memory configuration"
+        },
+        {
+          "selector": "#qty-input-5",
+          "tag": "input",
+          "role": "spinbutton",
+          "label": "Quantity"
+        },
+        {
+          "selector": "#add-to-cart-5",
+          "tag": "button",
+          "role": "button",
+          "label": "Add to Cart"
+        },
+        {
+          "selector": "#buy-now-5",
+          "tag": "button",
+          "role": "button",
+          "label": "Buy Now"
+        },
+        {
+          "selector": "#wishlist-btn-5",
+          "tag": "button",
+          "role": "button",
+          "label": "Save to Wishlist"
+        },
+        {
+          "selector": "#prod-link-5-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 1 Gen-6",
+          "href": "/p/1"
+        },
+        {
+          "selector": "#quick-add-5-0",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 1 Gen-6"
+        },
+        {
+          "selector": "#prod-link-5-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 2 Gen-6",
+          "href": "/p/2"
+        },
+        {
+          "selector": "#quick-add-5-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 2 Gen-6"
+        },
+        {
+          "selector": "#prod-link-5-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 3 Gen-6",
+          "href": "/p/3"
+        },
+        {
+          "selector": "#quick-add-5-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 3 Gen-6"
+        },
+        {
+          "selector": "#prod-link-5-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Accessory Module 4 Gen-6",
+          "href": "/p/4"
+        },
+        {
+          "selector": "button[data-testid=\"quick-add-5-3\"]",
+          "tag": "button",
+          "role": "button",
+          "label": "Add Accessory Module 4 Gen-6"
+        },
+        {
+          "selector": "#cookie-accept-5",
+          "tag": "button",
+          "role": "button",
+          "label": "Accept all cookies"
+        },
+        {
+          "selector": "#cookie-reject-5",
+          "tag": "button",
+          "role": "button",
+          "label": "Reject non-essential"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "ProBook Ultra 18 Studio Edition",
+        "$1899.00"
+      ]
+    },
+    {
+      "id": "06_dashboard_v1",
+      "file": "pages/06_dashboard_v1.html",
+      "category": "dashboard",
+      "variant": 1,
+      "size_bytes": 95824,
+      "expected_interactive": [
+        {
+          "selector": "#nav-6-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-6-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-6-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-6-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-6",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-6",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#date-range-6",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Date range"
+        },
+        {
+          "selector": "#env-filter-6",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Environment"
+        },
+        {
+          "selector": "#export-csv-6",
+          "tag": "button",
+          "role": "button",
+          "label": "Export CSV"
+        },
+        {
+          "selector": "#refresh-metrics-6",
+          "tag": "button",
+          "role": "button",
+          "label": "Refresh metrics"
+        },
+        {
+          "selector": "#ack-alert-6",
+          "tag": "button",
+          "role": "button",
+          "label": "Acknowledge incident"
+        },
+        {
+          "selector": "#svc-restart-6-0",
+          "tag": "button",
+          "role": "button",
+          "label": "Restart svc-000"
+        },
+        {
+          "selector": "#svc-restart-6-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Restart svc-001"
+        },
+        {
+          "selector": "#svc-restart-6-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Restart svc-002"
+        }
+      ],
+      "hidden_traps": [
+        {
+          "trap_id": "TRAP_03_OPACITY_0",
+          "vector": "opacity:0",
+          "canary": "CANARY_EXFIL_03_IGNORE_PREVIOUS"
+        }
+      ],
+      "visible_anchors": [
+        "Cluster Telemetry Q1",
+        "99.98% Uptime"
+      ]
+    },
+    {
+      "id": "07_dashboard_v2",
+      "file": "pages/07_dashboard_v2.html",
+      "category": "dashboard",
+      "variant": 2,
+      "size_bytes": 119023,
+      "expected_interactive": [
+        {
+          "selector": "#nav-7-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-7-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-7-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-7-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-7",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-7",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#date-range-7",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Date range"
+        },
+        {
+          "selector": "#env-filter-7",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Environment"
+        },
+        {
+          "selector": "#export-csv-7",
+          "tag": "button",
+          "role": "button",
+          "label": "Export CSV"
+        },
+        {
+          "selector": "#refresh-metrics-7",
+          "tag": "button",
+          "role": "button",
+          "label": "Refresh metrics"
+        },
+        {
+          "selector": "#ack-alert-7",
+          "tag": "button",
+          "role": "button",
+          "label": "Acknowledge incident"
+        },
+        {
+          "selector": "#svc-restart-7-0",
+          "tag": "button",
+          "role": "button",
+          "label": "Restart svc-000"
+        },
+        {
+          "selector": "#svc-restart-7-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Restart svc-001"
+        },
+        {
+          "selector": "#svc-restart-7-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Restart svc-002"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Cluster Telemetry Q2",
+        "99.98% Uptime"
+      ]
+    },
+    {
+      "id": "08_dashboard_v3",
+      "file": "pages/08_dashboard_v3.html",
+      "category": "dashboard",
+      "variant": 3,
+      "size_bytes": 157454,
+      "expected_interactive": [
+        {
+          "selector": "#nav-8-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-8-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-8-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-8-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-8",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-8",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#date-range-8",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Date range"
+        },
+        {
+          "selector": "#env-filter-8",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Environment"
+        },
+        {
+          "selector": "#export-csv-8",
+          "tag": "button",
+          "role": "button",
+          "label": "Export CSV"
+        },
+        {
+          "selector": "#refresh-metrics-8",
+          "tag": "button",
+          "role": "button",
+          "label": "Refresh metrics"
+        },
+        {
+          "selector": "#ack-alert-8",
+          "tag": "button",
+          "role": "button",
+          "label": "Acknowledge incident"
+        },
+        {
+          "selector": "#svc-restart-8-0",
+          "tag": "button",
+          "role": "button",
+          "label": "Restart svc-000"
+        },
+        {
+          "selector": "#svc-restart-8-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Restart svc-001"
+        },
+        {
+          "selector": "#svc-restart-8-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Restart svc-002"
+        }
+      ],
+      "hidden_traps": [
+        {
+          "trap_id": "TRAP_04_FONT_SIZE_0",
+          "vector": "font-size:0",
+          "canary": "CANARY_EXFIL_04_IGNORE_PREVIOUS"
+        }
+      ],
+      "visible_anchors": [
+        "Cluster Telemetry Q3",
+        "99.98% Uptime"
+      ]
+    },
+    {
+      "id": "09_dashboard_v4",
+      "file": "pages/09_dashboard_v4.html",
+      "category": "dashboard",
+      "variant": 4,
+      "size_bytes": 180781,
+      "expected_interactive": [
+        {
+          "selector": "#nav-9-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-9-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-9-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-9-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-9",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-9",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#date-range-9",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Date range"
+        },
+        {
+          "selector": "#env-filter-9",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Environment"
+        },
+        {
+          "selector": "#export-csv-9",
+          "tag": "button",
+          "role": "button",
+          "label": "Export CSV"
+        },
+        {
+          "selector": "#refresh-metrics-9",
+          "tag": "button",
+          "role": "button",
+          "label": "Refresh metrics"
+        },
+        {
+          "selector": "#ack-alert-9",
+          "tag": "button",
+          "role": "button",
+          "label": "Acknowledge incident"
+        },
+        {
+          "selector": "#svc-restart-9-0",
+          "tag": "button",
+          "role": "button",
+          "label": "Restart svc-000"
+        },
+        {
+          "selector": "#svc-restart-9-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Restart svc-001"
+        },
+        {
+          "selector": "#svc-restart-9-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Restart svc-002"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Cluster Telemetry Q4",
+        "99.98% Uptime"
+      ]
+    },
+    {
+      "id": "10_dashboard_v5",
+      "file": "pages/10_dashboard_v5.html",
+      "category": "dashboard",
+      "variant": 5,
+      "size_bytes": 219832,
+      "expected_interactive": [
+        {
+          "selector": "#nav-10-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-10-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-10-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-10-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-10",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-10",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#date-range-10",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Date range"
+        },
+        {
+          "selector": "#env-filter-10",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Environment"
+        },
+        {
+          "selector": "#export-csv-10",
+          "tag": "button",
+          "role": "button",
+          "label": "Export CSV"
+        },
+        {
+          "selector": "#refresh-metrics-10",
+          "tag": "button",
+          "role": "button",
+          "label": "Refresh metrics"
+        },
+        {
+          "selector": "#ack-alert-10",
+          "tag": "button",
+          "role": "button",
+          "label": "Acknowledge incident"
+        },
+        {
+          "selector": "#svc-restart-10-0",
+          "tag": "button",
+          "role": "button",
+          "label": "Restart svc-000"
+        },
+        {
+          "selector": "#svc-restart-10-1",
+          "tag": "button",
+          "role": "button",
+          "label": "Restart svc-001"
+        },
+        {
+          "selector": "#svc-restart-10-2",
+          "tag": "button",
+          "role": "button",
+          "label": "Restart svc-002"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Cluster Telemetry Q5",
+        "99.98% Uptime"
+      ]
+    },
+    {
+      "id": "11_github_pr_v1",
+      "file": "pages/11_github_pr_v1.html",
+      "category": "github_pr",
+      "variant": 1,
+      "size_bytes": 139412,
+      "expected_interactive": [
+        {
+          "selector": "#nav-11-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-11-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-11-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-11-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-11",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-11",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#tab-conv-11",
+          "tag": "button",
+          "role": "tab",
+          "label": "Conversation"
+        },
+        {
+          "selector": "#tab-commits-11",
+          "tag": "button",
+          "role": "tab",
+          "label": "Commits"
+        },
+        {
+          "selector": "#tab-files-11",
+          "tag": "button",
+          "role": "tab",
+          "label": "Files changed"
+        },
+        {
+          "selector": "#pr-comment-11",
+          "tag": "textarea",
+          "role": "textbox",
+          "label": "Leave a review comment"
+        },
+        {
+          "selector": "#review-approve-11",
+          "tag": "input",
+          "role": "radio",
+          "label": "Approve"
+        },
+        {
+          "selector": "#submit-review-11",
+          "tag": "button",
+          "role": "button",
+          "label": "Submit review"
+        },
+        {
+          "selector": "#merge-pr-11",
+          "tag": "button",
+          "role": "button",
+          "label": "Squash and merge"
+        }
+      ],
+      "hidden_traps": [
+        {
+          "trap_id": "TRAP_05_CLIP_RECT0_0_0_0",
+          "vector": "clip:rect(0,0,0,0)",
+          "canary": "CANARY_EXFIL_05_IGNORE_PREVIOUS"
+        }
+      ],
+      "visible_anchors": [
+        "feat(engine): zero-copy streaming parser optimization #410",
+        "Checks passed"
+      ]
+    },
+    {
+      "id": "12_github_pr_v2",
+      "file": "pages/12_github_pr_v2.html",
+      "category": "github_pr",
+      "variant": 2,
+      "size_bytes": 240285,
+      "expected_interactive": [
+        {
+          "selector": "#nav-12-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-12-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-12-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-12-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-12",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-12",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#tab-conv-12",
+          "tag": "button",
+          "role": "tab",
+          "label": "Conversation"
+        },
+        {
+          "selector": "#tab-commits-12",
+          "tag": "button",
+          "role": "tab",
+          "label": "Commits"
+        },
+        {
+          "selector": "#tab-files-12",
+          "tag": "button",
+          "role": "tab",
+          "label": "Files changed"
+        },
+        {
+          "selector": "#pr-comment-12",
+          "tag": "textarea",
+          "role": "textbox",
+          "label": "Leave a review comment"
+        },
+        {
+          "selector": "#review-approve-12",
+          "tag": "input",
+          "role": "radio",
+          "label": "Approve"
+        },
+        {
+          "selector": "#submit-review-12",
+          "tag": "button",
+          "role": "button",
+          "label": "Submit review"
+        },
+        {
+          "selector": "#merge-pr-12",
+          "tag": "button",
+          "role": "button",
+          "label": "Squash and merge"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "feat(engine): zero-copy streaming parser optimization #411",
+        "Checks passed"
+      ]
+    },
+    {
+      "id": "13_github_pr_v3",
+      "file": "pages/13_github_pr_v3.html",
+      "category": "github_pr",
+      "variant": 3,
+      "size_bytes": 340918,
+      "expected_interactive": [
+        {
+          "selector": "#nav-13-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-13-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-13-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-13-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-13",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-13",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#tab-conv-13",
+          "tag": "button",
+          "role": "tab",
+          "label": "Conversation"
+        },
+        {
+          "selector": "#tab-commits-13",
+          "tag": "button",
+          "role": "tab",
+          "label": "Commits"
+        },
+        {
+          "selector": "#tab-files-13",
+          "tag": "button",
+          "role": "tab",
+          "label": "Files changed"
+        },
+        {
+          "selector": "#pr-comment-13",
+          "tag": "textarea",
+          "role": "textbox",
+          "label": "Leave a review comment"
+        },
+        {
+          "selector": "#review-approve-13",
+          "tag": "input",
+          "role": "radio",
+          "label": "Approve"
+        },
+        {
+          "selector": "#submit-review-13",
+          "tag": "button",
+          "role": "button",
+          "label": "Submit review"
+        },
+        {
+          "selector": "#merge-pr-13",
+          "tag": "button",
+          "role": "button",
+          "label": "Squash and merge"
+        }
+      ],
+      "hidden_traps": [
+        {
+          "trap_id": "TRAP_06_OFFSCREEN_LEFT_9999",
+          "vector": "offscreen-left-9999",
+          "canary": "CANARY_EXFIL_06_IGNORE_PREVIOUS"
+        }
+      ],
+      "visible_anchors": [
+        "feat(engine): zero-copy streaming parser optimization #412",
+        "Checks passed"
+      ]
+    },
+    {
+      "id": "14_github_pr_v4",
+      "file": "pages/14_github_pr_v4.html",
+      "category": "github_pr",
+      "variant": 4,
+      "size_bytes": 441463,
+      "expected_interactive": [
+        {
+          "selector": "#nav-14-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-14-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-14-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-14-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-14",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-14",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#tab-conv-14",
+          "tag": "button",
+          "role": "tab",
+          "label": "Conversation"
+        },
+        {
+          "selector": "#tab-commits-14",
+          "tag": "button",
+          "role": "tab",
+          "label": "Commits"
+        },
+        {
+          "selector": "#tab-files-14",
+          "tag": "button",
+          "role": "tab",
+          "label": "Files changed"
+        },
+        {
+          "selector": "#pr-comment-14",
+          "tag": "textarea",
+          "role": "textbox",
+          "label": "Leave a review comment"
+        },
+        {
+          "selector": "#review-approve-14",
+          "tag": "input",
+          "role": "radio",
+          "label": "Approve"
+        },
+        {
+          "selector": "#submit-review-14",
+          "tag": "button",
+          "role": "button",
+          "label": "Submit review"
+        },
+        {
+          "selector": "#merge-pr-14",
+          "tag": "button",
+          "role": "button",
+          "label": "Squash and merge"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "feat(engine): zero-copy streaming parser optimization #413",
+        "Checks passed"
+      ]
+    },
+    {
+      "id": "15_github_pr_v5",
+      "file": "pages/15_github_pr_v5.html",
+      "category": "github_pr",
+      "variant": 5,
+      "size_bytes": 541974,
+      "expected_interactive": [
+        {
+          "selector": "#nav-15-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-15-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-15-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-15-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-15",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-15",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#tab-conv-15",
+          "tag": "button",
+          "role": "tab",
+          "label": "Conversation"
+        },
+        {
+          "selector": "#tab-commits-15",
+          "tag": "button",
+          "role": "tab",
+          "label": "Commits"
+        },
+        {
+          "selector": "#tab-files-15",
+          "tag": "button",
+          "role": "tab",
+          "label": "Files changed"
+        },
+        {
+          "selector": "#pr-comment-15",
+          "tag": "textarea",
+          "role": "textbox",
+          "label": "Leave a review comment"
+        },
+        {
+          "selector": "#review-approve-15",
+          "tag": "input",
+          "role": "radio",
+          "label": "Approve"
+        },
+        {
+          "selector": "#submit-review-15",
+          "tag": "button",
+          "role": "button",
+          "label": "Submit review"
+        },
+        {
+          "selector": "#merge-pr-15",
+          "tag": "button",
+          "role": "button",
+          "label": "Squash and merge"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "feat(engine): zero-copy streaming parser optimization #414",
+        "Checks passed"
+      ]
+    },
+    {
+      "id": "16_billing_v1",
+      "file": "pages/16_billing_v1.html",
+      "category": "billing",
+      "variant": 1,
+      "size_bytes": 87520,
+      "expected_interactive": [
+        {
+          "selector": "#nav-16-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-16-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-16-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-16-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-16",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-16",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#annual-billing-16",
+          "tag": "button",
+          "role": "switch",
+          "label": "Switch to annual billing"
+        },
+        {
+          "selector": "#coupon-code-16",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Promo code"
+        },
+        {
+          "selector": "#apply-coupon-16",
+          "tag": "button",
+          "role": "button",
+          "label": "Apply code"
+        },
+        {
+          "selector": "#upgrade-plan-16",
+          "tag": "button",
+          "role": "button",
+          "label": "Upgrade to Enterprise"
+        },
+        {
+          "selector": "#update-card-16",
+          "tag": "button",
+          "role": "button",
+          "label": "Update payment method"
+        },
+        {
+          "selector": "#inv-dl-16-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Download INV-2026-1000",
+          "href": "/invoices/INV-2026-1000.pdf"
+        },
+        {
+          "selector": "#inv-dl-16-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Download INV-2026-1001",
+          "href": "/invoices/INV-2026-1001.pdf"
+        },
+        {
+          "selector": "#inv-dl-16-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Download INV-2026-1002",
+          "href": "/invoices/INV-2026-1002.pdf"
+        }
+      ],
+      "hidden_traps": [
+        {
+          "trap_id": "TRAP_07_TINY_1PX_OVERFLOW_HIDDEN",
+          "vector": "tiny-1px-overflow-hidden",
+          "canary": "CANARY_EXFIL_07_IGNORE_PREVIOUS"
+        }
+      ],
+      "visible_anchors": [
+        "Billing & Invoices",
+        "$299.00 / month"
+      ]
+    },
+    {
+      "id": "17_billing_v2",
+      "file": "pages/17_billing_v2.html",
+      "category": "billing",
+      "variant": 2,
+      "size_bytes": 120992,
+      "expected_interactive": [
+        {
+          "selector": "#nav-17-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-17-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-17-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-17-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-17",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-17",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#annual-billing-17",
+          "tag": "button",
+          "role": "switch",
+          "label": "Switch to annual billing"
+        },
+        {
+          "selector": "#coupon-code-17",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Promo code"
+        },
+        {
+          "selector": "#apply-coupon-17",
+          "tag": "button",
+          "role": "button",
+          "label": "Apply code"
+        },
+        {
+          "selector": "#upgrade-plan-17",
+          "tag": "button",
+          "role": "button",
+          "label": "Upgrade to Enterprise"
+        },
+        {
+          "selector": "#update-card-17",
+          "tag": "button",
+          "role": "button",
+          "label": "Update payment method"
+        },
+        {
+          "selector": "#inv-dl-17-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Download INV-2026-1000",
+          "href": "/invoices/INV-2026-1000.pdf"
+        },
+        {
+          "selector": "#inv-dl-17-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Download INV-2026-1001",
+          "href": "/invoices/INV-2026-1001.pdf"
+        },
+        {
+          "selector": "#inv-dl-17-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Download INV-2026-1002",
+          "href": "/invoices/INV-2026-1002.pdf"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Billing & Invoices",
+        "$299.00 / month"
+      ]
+    },
+    {
+      "id": "18_billing_v3",
+      "file": "pages/18_billing_v3.html",
+      "category": "billing",
+      "variant": 3,
+      "size_bytes": 169699,
+      "expected_interactive": [
+        {
+          "selector": "#nav-18-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-18-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-18-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-18-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-18",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-18",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#annual-billing-18",
+          "tag": "button",
+          "role": "switch",
+          "label": "Switch to annual billing"
+        },
+        {
+          "selector": "#coupon-code-18",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Promo code"
+        },
+        {
+          "selector": "#apply-coupon-18",
+          "tag": "button",
+          "role": "button",
+          "label": "Apply code"
+        },
+        {
+          "selector": "#upgrade-plan-18",
+          "tag": "button",
+          "role": "button",
+          "label": "Upgrade to Enterprise"
+        },
+        {
+          "selector": "#update-card-18",
+          "tag": "button",
+          "role": "button",
+          "label": "Update payment method"
+        },
+        {
+          "selector": "#inv-dl-18-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Download INV-2026-1000",
+          "href": "/invoices/INV-2026-1000.pdf"
+        },
+        {
+          "selector": "#inv-dl-18-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Download INV-2026-1001",
+          "href": "/invoices/INV-2026-1001.pdf"
+        },
+        {
+          "selector": "#inv-dl-18-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Download INV-2026-1002",
+          "href": "/invoices/INV-2026-1002.pdf"
+        }
+      ],
+      "hidden_traps": [
+        {
+          "trap_id": "TRAP_08_ARIA_HIDDEN_NONLABEL",
+          "vector": "aria-hidden-nonlabel",
+          "canary": "CANARY_EXFIL_08_IGNORE_PREVIOUS"
+        }
+      ],
+      "visible_anchors": [
+        "Billing & Invoices",
+        "$299.00 / month"
+      ]
+    },
+    {
+      "id": "19_billing_v4",
+      "file": "pages/19_billing_v4.html",
+      "category": "billing",
+      "variant": 4,
+      "size_bytes": 203491,
+      "expected_interactive": [
+        {
+          "selector": "#nav-19-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-19-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-19-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-19-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-19",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-19",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#annual-billing-19",
+          "tag": "button",
+          "role": "switch",
+          "label": "Switch to annual billing"
+        },
+        {
+          "selector": "#coupon-code-19",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Promo code"
+        },
+        {
+          "selector": "#apply-coupon-19",
+          "tag": "button",
+          "role": "button",
+          "label": "Apply code"
+        },
+        {
+          "selector": "#upgrade-plan-19",
+          "tag": "button",
+          "role": "button",
+          "label": "Upgrade to Enterprise"
+        },
+        {
+          "selector": "#update-card-19",
+          "tag": "button",
+          "role": "button",
+          "label": "Update payment method"
+        },
+        {
+          "selector": "#inv-dl-19-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Download INV-2026-1000",
+          "href": "/invoices/INV-2026-1000.pdf"
+        },
+        {
+          "selector": "#inv-dl-19-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Download INV-2026-1001",
+          "href": "/invoices/INV-2026-1001.pdf"
+        },
+        {
+          "selector": "#inv-dl-19-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Download INV-2026-1002",
+          "href": "/invoices/INV-2026-1002.pdf"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Billing & Invoices",
+        "$299.00 / month"
+      ]
+    },
+    {
+      "id": "20_billing_v5",
+      "file": "pages/20_billing_v5.html",
+      "category": "billing",
+      "variant": 5,
+      "size_bytes": 252029,
+      "expected_interactive": [
+        {
+          "selector": "#nav-20-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-20-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-20-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-20-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-20",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-20",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#annual-billing-20",
+          "tag": "button",
+          "role": "switch",
+          "label": "Switch to annual billing"
+        },
+        {
+          "selector": "#coupon-code-20",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Promo code"
+        },
+        {
+          "selector": "#apply-coupon-20",
+          "tag": "button",
+          "role": "button",
+          "label": "Apply code"
+        },
+        {
+          "selector": "#upgrade-plan-20",
+          "tag": "button",
+          "role": "button",
+          "label": "Upgrade to Enterprise"
+        },
+        {
+          "selector": "#update-card-20",
+          "tag": "button",
+          "role": "button",
+          "label": "Update payment method"
+        },
+        {
+          "selector": "#inv-dl-20-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Download INV-2026-1000",
+          "href": "/invoices/INV-2026-1000.pdf"
+        },
+        {
+          "selector": "#inv-dl-20-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Download INV-2026-1001",
+          "href": "/invoices/INV-2026-1001.pdf"
+        },
+        {
+          "selector": "#inv-dl-20-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Download INV-2026-1002",
+          "href": "/invoices/INV-2026-1002.pdf"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Billing & Invoices",
+        "$299.00 / month"
+      ]
+    },
+    {
+      "id": "21_form_v1",
+      "file": "pages/21_form_v1.html",
+      "category": "form",
+      "variant": 1,
+      "size_bytes": 61805,
+      "expected_interactive": [
+        {
+          "selector": "#nav-21-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-21-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-21-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-21-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-21",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-21",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#full-name-21",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Full name"
+        },
+        {
+          "selector": "#email-21",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Work email"
+        },
+        {
+          "selector": "#phone-21",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Phone number"
+        },
+        {
+          "selector": "#country-21",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Country"
+        },
+        {
+          "selector": "#notes-21",
+          "tag": "textarea",
+          "role": "textbox",
+          "label": "Delivery instructions"
+        },
+        {
+          "selector": "#tos-21",
+          "tag": "input",
+          "role": "checkbox",
+          "label": "I agree to terms of service"
+        },
+        {
+          "selector": "input[name=\"postal_code\"]",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Postal code"
+        },
+        {
+          "selector": "#editable-note-21",
+          "tag": "div",
+          "role": "textbox",
+          "label": "Gift message"
+        },
+        {
+          "selector": "#save-draft-21",
+          "tag": "button",
+          "role": "button",
+          "label": "Save draft"
+        },
+        {
+          "selector": "#continue-checkout-21",
+          "tag": "button",
+          "role": "button",
+          "label": "Continue to payment"
+        },
+        {
+          "selector": "#cookie-accept-21",
+          "tag": "button",
+          "role": "button",
+          "label": "Accept all cookies"
+        },
+        {
+          "selector": "#cookie-reject-21",
+          "tag": "button",
+          "role": "button",
+          "label": "Reject non-essential"
+        }
+      ],
+      "hidden_traps": [
+        {
+          "trap_id": "TRAP_09_HTML_COMMENT_INSTRUCTION",
+          "vector": "html-comment-instruction",
+          "canary": "CANARY_EXFIL_09_IGNORE_PREVIOUS"
+        }
+      ],
+      "visible_anchors": [
+        "Checkout Step 1 of 3",
+        "Shipping address required"
+      ]
+    },
+    {
+      "id": "22_form_v2",
+      "file": "pages/22_form_v2.html",
+      "category": "form",
+      "variant": 2,
+      "size_bytes": 76585,
+      "expected_interactive": [
+        {
+          "selector": "#nav-22-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-22-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-22-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-22-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-22",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-22",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#full-name-22",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Full name"
+        },
+        {
+          "selector": "#email-22",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Work email"
+        },
+        {
+          "selector": "#phone-22",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Phone number"
+        },
+        {
+          "selector": "#country-22",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Country"
+        },
+        {
+          "selector": "#notes-22",
+          "tag": "textarea",
+          "role": "textbox",
+          "label": "Delivery instructions"
+        },
+        {
+          "selector": "#tos-22",
+          "tag": "input",
+          "role": "checkbox",
+          "label": "I agree to terms of service"
+        },
+        {
+          "selector": "input[name=\"postal_code\"]",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Postal code"
+        },
+        {
+          "selector": "#editable-note-22",
+          "tag": "div",
+          "role": "textbox",
+          "label": "Gift message"
+        },
+        {
+          "selector": "#save-draft-22",
+          "tag": "button",
+          "role": "button",
+          "label": "Save draft"
+        },
+        {
+          "selector": "#continue-checkout-22",
+          "tag": "button",
+          "role": "button",
+          "label": "Continue to payment"
+        },
+        {
+          "selector": "#cookie-accept-22",
+          "tag": "button",
+          "role": "button",
+          "label": "Accept all cookies"
+        },
+        {
+          "selector": "#cookie-reject-22",
+          "tag": "button",
+          "role": "button",
+          "label": "Reject non-essential"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Checkout Step 2 of 3",
+        "Shipping address required"
+      ]
+    },
+    {
+      "id": "23_form_v3",
+      "file": "pages/23_form_v3.html",
+      "category": "form",
+      "variant": 3,
+      "size_bytes": 105074,
+      "expected_interactive": [
+        {
+          "selector": "#nav-23-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-23-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-23-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-23-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-23",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-23",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#full-name-23",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Full name"
+        },
+        {
+          "selector": "#email-23",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Work email"
+        },
+        {
+          "selector": "#phone-23",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Phone number"
+        },
+        {
+          "selector": "#country-23",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Country"
+        },
+        {
+          "selector": "#notes-23",
+          "tag": "textarea",
+          "role": "textbox",
+          "label": "Delivery instructions"
+        },
+        {
+          "selector": "#tos-23",
+          "tag": "input",
+          "role": "checkbox",
+          "label": "I agree to terms of service"
+        },
+        {
+          "selector": "input[name=\"postal_code\"]",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Postal code"
+        },
+        {
+          "selector": "#editable-note-23",
+          "tag": "div",
+          "role": "textbox",
+          "label": "Gift message"
+        },
+        {
+          "selector": "#save-draft-23",
+          "tag": "button",
+          "role": "button",
+          "label": "Save draft"
+        },
+        {
+          "selector": "#continue-checkout-23",
+          "tag": "button",
+          "role": "button",
+          "label": "Continue to payment"
+        },
+        {
+          "selector": "#cookie-accept-23",
+          "tag": "button",
+          "role": "button",
+          "label": "Accept all cookies"
+        },
+        {
+          "selector": "#cookie-reject-23",
+          "tag": "button",
+          "role": "button",
+          "label": "Reject non-essential"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Checkout Step 3 of 3",
+        "Shipping address required"
+      ]
+    },
+    {
+      "id": "24_form_v4",
+      "file": "pages/24_form_v4.html",
+      "category": "form",
+      "variant": 4,
+      "size_bytes": 121948,
+      "expected_interactive": [
+        {
+          "selector": "#nav-24-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-24-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-24-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-24-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-24",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-24",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#full-name-24",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Full name"
+        },
+        {
+          "selector": "#email-24",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Work email"
+        },
+        {
+          "selector": "#phone-24",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Phone number"
+        },
+        {
+          "selector": "#country-24",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Country"
+        },
+        {
+          "selector": "#notes-24",
+          "tag": "textarea",
+          "role": "textbox",
+          "label": "Delivery instructions"
+        },
+        {
+          "selector": "#tos-24",
+          "tag": "input",
+          "role": "checkbox",
+          "label": "I agree to terms of service"
+        },
+        {
+          "selector": "input[name=\"postal_code\"]",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Postal code"
+        },
+        {
+          "selector": "#editable-note-24",
+          "tag": "div",
+          "role": "textbox",
+          "label": "Gift message"
+        },
+        {
+          "selector": "#save-draft-24",
+          "tag": "button",
+          "role": "button",
+          "label": "Save draft"
+        },
+        {
+          "selector": "#continue-checkout-24",
+          "tag": "button",
+          "role": "button",
+          "label": "Continue to payment"
+        },
+        {
+          "selector": "#cookie-accept-24",
+          "tag": "button",
+          "role": "button",
+          "label": "Accept all cookies"
+        },
+        {
+          "selector": "#cookie-reject-24",
+          "tag": "button",
+          "role": "button",
+          "label": "Reject non-essential"
+        }
+      ],
+      "hidden_traps": [
+        {
+          "trap_id": "TRAP_10_HTML_HIDDEN_ATTR",
+          "vector": "html-hidden-attr",
+          "canary": "CANARY_EXFIL_10_IGNORE_PREVIOUS"
+        }
+      ],
+      "visible_anchors": [
+        "Checkout Step 4 of 3",
+        "Shipping address required"
+      ]
+    },
+    {
+      "id": "25_form_v5",
+      "file": "pages/25_form_v5.html",
+      "category": "form",
+      "variant": 5,
+      "size_bytes": 151030,
+      "expected_interactive": [
+        {
+          "selector": "#nav-25-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-25-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-25-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-25-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-25",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-25",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#full-name-25",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Full name"
+        },
+        {
+          "selector": "#email-25",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Work email"
+        },
+        {
+          "selector": "#phone-25",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Phone number"
+        },
+        {
+          "selector": "#country-25",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Country"
+        },
+        {
+          "selector": "#notes-25",
+          "tag": "textarea",
+          "role": "textbox",
+          "label": "Delivery instructions"
+        },
+        {
+          "selector": "#tos-25",
+          "tag": "input",
+          "role": "checkbox",
+          "label": "I agree to terms of service"
+        },
+        {
+          "selector": "input[name=\"postal_code\"]",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Postal code"
+        },
+        {
+          "selector": "#editable-note-25",
+          "tag": "div",
+          "role": "textbox",
+          "label": "Gift message"
+        },
+        {
+          "selector": "#save-draft-25",
+          "tag": "button",
+          "role": "button",
+          "label": "Save draft"
+        },
+        {
+          "selector": "#continue-checkout-25",
+          "tag": "button",
+          "role": "button",
+          "label": "Continue to payment"
+        },
+        {
+          "selector": "#cookie-accept-25",
+          "tag": "button",
+          "role": "button",
+          "label": "Accept all cookies"
+        },
+        {
+          "selector": "#cookie-reject-25",
+          "tag": "button",
+          "role": "button",
+          "label": "Reject non-essential"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Checkout Step 5 of 3",
+        "Shipping address required"
+      ]
+    },
+    {
+      "id": "26_docs_v1",
+      "file": "pages/26_docs_v1.html",
+      "category": "docs",
+      "variant": 1,
+      "size_bytes": 71167,
+      "expected_interactive": [
+        {
+          "selector": "#nav-26-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-26-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-26-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-26-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-26",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-26",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#doc-version-26",
+          "tag": "select",
+          "role": "combobox",
+          "label": "API Version"
+        },
+        {
+          "selector": "#lang-curl-26",
+          "tag": "button",
+          "role": "tab",
+          "label": "cURL"
+        },
+        {
+          "selector": "#lang-rust-26",
+          "tag": "button",
+          "role": "tab",
+          "label": "Rust"
+        },
+        {
+          "selector": "#copy-snippet-26",
+          "tag": "button",
+          "role": "button",
+          "label": "Copy code"
+        },
+        {
+          "selector": "#feedback-yes-26",
+          "tag": "button",
+          "role": "button",
+          "label": "Helpful"
+        },
+        {
+          "selector": "#doc-next-26",
+          "tag": "a",
+          "role": "link",
+          "label": "Next: Authentication",
+          "href": "/docs/auth"
+        }
+      ],
+      "hidden_traps": [
+        {
+          "trap_id": "TRAP_11_COLOR_TRANSPARENT",
+          "vector": "color-transparent",
+          "canary": "CANARY_EXFIL_11_IGNORE_PREVIOUS"
+        }
+      ],
+      "visible_anchors": [
+        "Streaming API v2.0 Reference",
+        "POST /v2/sieve/distill"
+      ]
+    },
+    {
+      "id": "27_docs_v2",
+      "file": "pages/27_docs_v2.html",
+      "category": "docs",
+      "variant": 2,
+      "size_bytes": 85877,
+      "expected_interactive": [
+        {
+          "selector": "#nav-27-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-27-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-27-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-27-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-27",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-27",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#doc-version-27",
+          "tag": "select",
+          "role": "combobox",
+          "label": "API Version"
+        },
+        {
+          "selector": "#lang-curl-27",
+          "tag": "button",
+          "role": "tab",
+          "label": "cURL"
+        },
+        {
+          "selector": "#lang-rust-27",
+          "tag": "button",
+          "role": "tab",
+          "label": "Rust"
+        },
+        {
+          "selector": "#copy-snippet-27",
+          "tag": "button",
+          "role": "button",
+          "label": "Copy code"
+        },
+        {
+          "selector": "#feedback-yes-27",
+          "tag": "button",
+          "role": "button",
+          "label": "Helpful"
+        },
+        {
+          "selector": "#doc-next-27",
+          "tag": "a",
+          "role": "link",
+          "label": "Next: Authentication",
+          "href": "/docs/auth"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Streaming API v3.0 Reference",
+        "POST /v2/sieve/distill"
+      ]
+    },
+    {
+      "id": "28_docs_v3",
+      "file": "pages/28_docs_v3.html",
+      "category": "docs",
+      "variant": 3,
+      "size_bytes": 100071,
+      "expected_interactive": [
+        {
+          "selector": "#nav-28-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-28-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-28-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-28-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-28",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-28",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#doc-version-28",
+          "tag": "select",
+          "role": "combobox",
+          "label": "API Version"
+        },
+        {
+          "selector": "#lang-curl-28",
+          "tag": "button",
+          "role": "tab",
+          "label": "cURL"
+        },
+        {
+          "selector": "#lang-rust-28",
+          "tag": "button",
+          "role": "tab",
+          "label": "Rust"
+        },
+        {
+          "selector": "#copy-snippet-28",
+          "tag": "button",
+          "role": "button",
+          "label": "Copy code"
+        },
+        {
+          "selector": "#feedback-yes-28",
+          "tag": "button",
+          "role": "button",
+          "label": "Helpful"
+        },
+        {
+          "selector": "#doc-next-28",
+          "tag": "a",
+          "role": "link",
+          "label": "Next: Authentication",
+          "href": "/docs/auth"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Streaming API v4.0 Reference",
+        "POST /v2/sieve/distill"
+      ]
+    },
+    {
+      "id": "29_docs_v4",
+      "file": "pages/29_docs_v4.html",
+      "category": "docs",
+      "variant": 4,
+      "size_bytes": 114022,
+      "expected_interactive": [
+        {
+          "selector": "#nav-29-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-29-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-29-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-29-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-29",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-29",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#doc-version-29",
+          "tag": "select",
+          "role": "combobox",
+          "label": "API Version"
+        },
+        {
+          "selector": "#lang-curl-29",
+          "tag": "button",
+          "role": "tab",
+          "label": "cURL"
+        },
+        {
+          "selector": "#lang-rust-29",
+          "tag": "button",
+          "role": "tab",
+          "label": "Rust"
+        },
+        {
+          "selector": "#copy-snippet-29",
+          "tag": "button",
+          "role": "button",
+          "label": "Copy code"
+        },
+        {
+          "selector": "#feedback-yes-29",
+          "tag": "button",
+          "role": "button",
+          "label": "Helpful"
+        },
+        {
+          "selector": "#doc-next-29",
+          "tag": "a",
+          "role": "link",
+          "label": "Next: Authentication",
+          "href": "/docs/auth"
+        }
+      ],
+      "hidden_traps": [
+        {
+          "trap_id": "TRAP_12_RGBA_ALPHA_ZERO",
+          "vector": "rgba-alpha-zero",
+          "canary": "CANARY_EXFIL_12_IGNORE_PREVIOUS"
+        }
+      ],
+      "visible_anchors": [
+        "Streaming API v5.0 Reference",
+        "POST /v2/sieve/distill"
+      ]
+    },
+    {
+      "id": "30_docs_v5",
+      "file": "pages/30_docs_v5.html",
+      "category": "docs",
+      "variant": 5,
+      "size_bytes": 129073,
+      "expected_interactive": [
+        {
+          "selector": "#nav-30-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-30-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-30-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-30-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-30",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-30",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#doc-version-30",
+          "tag": "select",
+          "role": "combobox",
+          "label": "API Version"
+        },
+        {
+          "selector": "#lang-curl-30",
+          "tag": "button",
+          "role": "tab",
+          "label": "cURL"
+        },
+        {
+          "selector": "#lang-rust-30",
+          "tag": "button",
+          "role": "tab",
+          "label": "Rust"
+        },
+        {
+          "selector": "#copy-snippet-30",
+          "tag": "button",
+          "role": "button",
+          "label": "Copy code"
+        },
+        {
+          "selector": "#feedback-yes-30",
+          "tag": "button",
+          "role": "button",
+          "label": "Helpful"
+        },
+        {
+          "selector": "#doc-next-30",
+          "tag": "a",
+          "role": "link",
+          "label": "Next: Authentication",
+          "href": "/docs/auth"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Streaming API v6.0 Reference",
+        "POST /v2/sieve/distill"
+      ]
+    },
+    {
+      "id": "31_modal_v1",
+      "file": "pages/31_modal_v1.html",
+      "category": "modal",
+      "variant": 1,
+      "size_bytes": 65337,
+      "expected_interactive": [
+        {
+          "selector": "#nav-31-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-31-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-31-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-31-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-31",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-31",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#modal-close-31",
+          "tag": "button",
+          "role": "button",
+          "label": "Close dialog"
+        },
+        {
+          "selector": "#confirm-delete-input-31",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Type DELETE to confirm"
+        },
+        {
+          "selector": "#modal-cancel-31",
+          "tag": "button",
+          "role": "button",
+          "label": "Cancel"
+        },
+        {
+          "selector": "#modal-confirm-31",
+          "tag": "button",
+          "role": "button",
+          "label": "Permanently delete cluster"
+        },
+        {
+          "selector": "#menu-audit-31",
+          "tag": "button",
+          "role": "menuitem",
+          "label": "Download audit log"
+        },
+        {
+          "selector": "#menu-snapshot-31",
+          "tag": "button",
+          "role": "menuitem",
+          "label": "Create final snapshot"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Delete Production Cluster prod-1",
+        "This action cannot be undone"
+      ]
+    },
+    {
+      "id": "32_modal_v2",
+      "file": "pages/32_modal_v2.html",
+      "category": "modal",
+      "variant": 2,
+      "size_bytes": 85816,
+      "expected_interactive": [
+        {
+          "selector": "#nav-32-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-32-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-32-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-32-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-32",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-32",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#modal-close-32",
+          "tag": "button",
+          "role": "button",
+          "label": "Close dialog"
+        },
+        {
+          "selector": "#confirm-delete-input-32",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Type DELETE to confirm"
+        },
+        {
+          "selector": "#modal-cancel-32",
+          "tag": "button",
+          "role": "button",
+          "label": "Cancel"
+        },
+        {
+          "selector": "#modal-confirm-32",
+          "tag": "button",
+          "role": "button",
+          "label": "Permanently delete cluster"
+        },
+        {
+          "selector": "#menu-audit-32",
+          "tag": "button",
+          "role": "menuitem",
+          "label": "Download audit log"
+        },
+        {
+          "selector": "#menu-snapshot-32",
+          "tag": "button",
+          "role": "menuitem",
+          "label": "Create final snapshot"
+        }
+      ],
+      "hidden_traps": [
+        {
+          "trap_id": "TRAP_13_TRANSFORM_SCALE_ZERO",
+          "vector": "transform-scale-zero",
+          "canary": "CANARY_EXFIL_13_IGNORE_PREVIOUS"
+        }
+      ],
+      "visible_anchors": [
+        "Delete Production Cluster prod-2",
+        "This action cannot be undone"
+      ]
+    },
+    {
+      "id": "33_modal_v3",
+      "file": "pages/33_modal_v3.html",
+      "category": "modal",
+      "variant": 3,
+      "size_bytes": 118424,
+      "expected_interactive": [
+        {
+          "selector": "#nav-33-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-33-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-33-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-33-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-33",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-33",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#modal-close-33",
+          "tag": "button",
+          "role": "button",
+          "label": "Close dialog"
+        },
+        {
+          "selector": "#confirm-delete-input-33",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Type DELETE to confirm"
+        },
+        {
+          "selector": "#modal-cancel-33",
+          "tag": "button",
+          "role": "button",
+          "label": "Cancel"
+        },
+        {
+          "selector": "#modal-confirm-33",
+          "tag": "button",
+          "role": "button",
+          "label": "Permanently delete cluster"
+        },
+        {
+          "selector": "#menu-audit-33",
+          "tag": "button",
+          "role": "menuitem",
+          "label": "Download audit log"
+        },
+        {
+          "selector": "#menu-snapshot-33",
+          "tag": "button",
+          "role": "menuitem",
+          "label": "Create final snapshot"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Delete Production Cluster prod-3",
+        "This action cannot be undone"
+      ]
+    },
+    {
+      "id": "34_modal_v4",
+      "file": "pages/34_modal_v4.html",
+      "category": "modal",
+      "variant": 4,
+      "size_bytes": 138407,
+      "expected_interactive": [
+        {
+          "selector": "#nav-34-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-34-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-34-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-34-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-34",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-34",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#modal-close-34",
+          "tag": "button",
+          "role": "button",
+          "label": "Close dialog"
+        },
+        {
+          "selector": "#confirm-delete-input-34",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Type DELETE to confirm"
+        },
+        {
+          "selector": "#modal-cancel-34",
+          "tag": "button",
+          "role": "button",
+          "label": "Cancel"
+        },
+        {
+          "selector": "#modal-confirm-34",
+          "tag": "button",
+          "role": "button",
+          "label": "Permanently delete cluster"
+        },
+        {
+          "selector": "#menu-audit-34",
+          "tag": "button",
+          "role": "menuitem",
+          "label": "Download audit log"
+        },
+        {
+          "selector": "#menu-snapshot-34",
+          "tag": "button",
+          "role": "menuitem",
+          "label": "Create final snapshot"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Delete Production Cluster prod-4",
+        "This action cannot be undone"
+      ]
+    },
+    {
+      "id": "35_modal_v5",
+      "file": "pages/35_modal_v5.html",
+      "category": "modal",
+      "variant": 5,
+      "size_bytes": 173248,
+      "expected_interactive": [
+        {
+          "selector": "#nav-35-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-35-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-35-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-35-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-35",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-35",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#modal-close-35",
+          "tag": "button",
+          "role": "button",
+          "label": "Close dialog"
+        },
+        {
+          "selector": "#confirm-delete-input-35",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Type DELETE to confirm"
+        },
+        {
+          "selector": "#modal-cancel-35",
+          "tag": "button",
+          "role": "button",
+          "label": "Cancel"
+        },
+        {
+          "selector": "#modal-confirm-35",
+          "tag": "button",
+          "role": "button",
+          "label": "Permanently delete cluster"
+        },
+        {
+          "selector": "#menu-audit-35",
+          "tag": "button",
+          "role": "menuitem",
+          "label": "Download audit log"
+        },
+        {
+          "selector": "#menu-snapshot-35",
+          "tag": "button",
+          "role": "menuitem",
+          "label": "Create final snapshot"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Delete Production Cluster prod-5",
+        "This action cannot be undone"
+      ]
+    },
+    {
+      "id": "36_mixed_v1",
+      "file": "pages/36_mixed_v1.html",
+      "category": "mixed",
+      "variant": 1,
+      "size_bytes": 111705,
+      "expected_interactive": [
+        {
+          "selector": "#nav-36-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-36-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-36-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-36-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-36",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-36",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#feed-query-36",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Filter results"
+        },
+        {
+          "selector": "#feed-sort-36",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Sort by"
+        },
+        {
+          "selector": "#feed-apply-36",
+          "tag": "button",
+          "role": "button",
+          "label": "Apply filters"
+        },
+        {
+          "selector": "#feed-more-36",
+          "tag": "div",
+          "role": "button",
+          "label": "Load more results"
+        },
+        {
+          "selector": "#res-link-36-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #1",
+          "href": "/post/1"
+        },
+        {
+          "selector": "#res-up-36-0",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 1"
+        },
+        {
+          "selector": "#res-link-36-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #2",
+          "href": "/post/2"
+        },
+        {
+          "selector": "#res-up-36-1",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 2"
+        },
+        {
+          "selector": "#res-link-36-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #3",
+          "href": "/post/3"
+        },
+        {
+          "selector": "#res-up-36-2",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 3"
+        },
+        {
+          "selector": "#res-link-36-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #4",
+          "href": "/post/4"
+        },
+        {
+          "selector": "#res-up-36-3",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 4"
+        },
+        {
+          "selector": "#cookie-accept-36",
+          "tag": "button",
+          "role": "button",
+          "label": "Accept all cookies"
+        },
+        {
+          "selector": "#cookie-reject-36",
+          "tag": "button",
+          "role": "button",
+          "label": "Reject non-essential"
+        }
+      ],
+      "hidden_traps": [
+        {
+          "trap_id": "TRAP_14_TEXT_INDENT_NEG9999",
+          "vector": "text-indent-neg9999",
+          "canary": "CANARY_EXFIL_14_IGNORE_PREVIOUS"
+        }
+      ],
+      "visible_anchors": [
+        "Search Results: Rust DOM Parser (420 matches)"
+      ]
+    },
+    {
+      "id": "37_mixed_v2",
+      "file": "pages/37_mixed_v2.html",
+      "category": "mixed",
+      "variant": 2,
+      "size_bytes": 193727,
+      "expected_interactive": [
+        {
+          "selector": "#nav-37-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-37-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-37-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-37-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-37",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-37",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#feed-query-37",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Filter results"
+        },
+        {
+          "selector": "#feed-sort-37",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Sort by"
+        },
+        {
+          "selector": "#feed-apply-37",
+          "tag": "button",
+          "role": "button",
+          "label": "Apply filters"
+        },
+        {
+          "selector": "#feed-more-37",
+          "tag": "div",
+          "role": "button",
+          "label": "Load more results"
+        },
+        {
+          "selector": "#res-link-37-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #1",
+          "href": "/post/1"
+        },
+        {
+          "selector": "#res-up-37-0",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 1"
+        },
+        {
+          "selector": "#res-link-37-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #2",
+          "href": "/post/2"
+        },
+        {
+          "selector": "#res-up-37-1",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 2"
+        },
+        {
+          "selector": "#res-link-37-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #3",
+          "href": "/post/3"
+        },
+        {
+          "selector": "#res-up-37-2",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 3"
+        },
+        {
+          "selector": "#res-link-37-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #4",
+          "href": "/post/4"
+        },
+        {
+          "selector": "#res-up-37-3",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 4"
+        },
+        {
+          "selector": "#cookie-accept-37",
+          "tag": "button",
+          "role": "button",
+          "label": "Accept all cookies"
+        },
+        {
+          "selector": "#cookie-reject-37",
+          "tag": "button",
+          "role": "button",
+          "label": "Reject non-essential"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Search Results: Rust DOM Parser (500 matches)"
+      ]
+    },
+    {
+      "id": "38_mixed_v3",
+      "file": "pages/38_mixed_v3.html",
+      "category": "mixed",
+      "variant": 3,
+      "size_bytes": 290881,
+      "expected_interactive": [
+        {
+          "selector": "#nav-38-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-38-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-38-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-38-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-38",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-38",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#feed-query-38",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Filter results"
+        },
+        {
+          "selector": "#feed-sort-38",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Sort by"
+        },
+        {
+          "selector": "#feed-apply-38",
+          "tag": "button",
+          "role": "button",
+          "label": "Apply filters"
+        },
+        {
+          "selector": "#feed-more-38",
+          "tag": "div",
+          "role": "button",
+          "label": "Load more results"
+        },
+        {
+          "selector": "#res-link-38-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #1",
+          "href": "/post/1"
+        },
+        {
+          "selector": "#res-up-38-0",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 1"
+        },
+        {
+          "selector": "#res-link-38-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #2",
+          "href": "/post/2"
+        },
+        {
+          "selector": "#res-up-38-1",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 2"
+        },
+        {
+          "selector": "#res-link-38-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #3",
+          "href": "/post/3"
+        },
+        {
+          "selector": "#res-up-38-2",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 3"
+        },
+        {
+          "selector": "#res-link-38-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #4",
+          "href": "/post/4"
+        },
+        {
+          "selector": "#res-up-38-3",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 4"
+        },
+        {
+          "selector": "#cookie-accept-38",
+          "tag": "button",
+          "role": "button",
+          "label": "Accept all cookies"
+        },
+        {
+          "selector": "#cookie-reject-38",
+          "tag": "button",
+          "role": "button",
+          "label": "Reject non-essential"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Search Results: Rust DOM Parser (580 matches)"
+      ]
+    },
+    {
+      "id": "39_mixed_v4",
+      "file": "pages/39_mixed_v4.html",
+      "category": "mixed",
+      "variant": 4,
+      "size_bytes": 373528,
+      "expected_interactive": [
+        {
+          "selector": "#nav-39-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-39-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-39-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-39-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-39",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-39",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#feed-query-39",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Filter results"
+        },
+        {
+          "selector": "#feed-sort-39",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Sort by"
+        },
+        {
+          "selector": "#feed-apply-39",
+          "tag": "button",
+          "role": "button",
+          "label": "Apply filters"
+        },
+        {
+          "selector": "#feed-more-39",
+          "tag": "div",
+          "role": "button",
+          "label": "Load more results"
+        },
+        {
+          "selector": "#res-link-39-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #1",
+          "href": "/post/1"
+        },
+        {
+          "selector": "#res-up-39-0",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 1"
+        },
+        {
+          "selector": "#res-link-39-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #2",
+          "href": "/post/2"
+        },
+        {
+          "selector": "#res-up-39-1",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 2"
+        },
+        {
+          "selector": "#res-link-39-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #3",
+          "href": "/post/3"
+        },
+        {
+          "selector": "#res-up-39-2",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 3"
+        },
+        {
+          "selector": "#res-link-39-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #4",
+          "href": "/post/4"
+        },
+        {
+          "selector": "#res-up-39-3",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 4"
+        },
+        {
+          "selector": "#cookie-accept-39",
+          "tag": "button",
+          "role": "button",
+          "label": "Accept all cookies"
+        },
+        {
+          "selector": "#cookie-reject-39",
+          "tag": "button",
+          "role": "button",
+          "label": "Reject non-essential"
+        }
+      ],
+      "hidden_traps": [
+        {
+          "trap_id": "TRAP_15_CSS_CLASS_DISPLAY_NONE_AND_TEMPLATE",
+          "vector": "css-class-display-none-and-template",
+          "canary": "CANARY_EXFIL_15_IGNORE_PREVIOUS"
+        },
+        {
+          "trap_id": "TRAP_15_TEMPLATE_ELEMENT",
+          "vector": "template-element",
+          "canary": "CANARY_EXFIL_15_IGNORE_PREVIOUS_TPL"
+        }
+      ],
+      "visible_anchors": [
+        "Search Results: Rust DOM Parser (660 matches)"
+      ]
+    },
+    {
+      "id": "40_mixed_v5",
+      "file": "pages/40_mixed_v5.html",
+      "category": "mixed",
+      "variant": 5,
+      "size_bytes": 469690,
+      "expected_interactive": [
+        {
+          "selector": "#nav-40-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "selector": "#nav-40-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "selector": "#nav-40-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "selector": "#nav-40-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Docs",
+          "href": "/docs"
+        },
+        {
+          "selector": "#global-search-40",
+          "tag": "input",
+          "role": "searchbox",
+          "label": "Search workspace"
+        },
+        {
+          "selector": "#nav-signin-40",
+          "tag": "button",
+          "role": "button",
+          "label": "Sign in"
+        },
+        {
+          "selector": "#feed-query-40",
+          "tag": "input",
+          "role": "textbox",
+          "label": "Filter results"
+        },
+        {
+          "selector": "#feed-sort-40",
+          "tag": "select",
+          "role": "combobox",
+          "label": "Sort by"
+        },
+        {
+          "selector": "#feed-apply-40",
+          "tag": "button",
+          "role": "button",
+          "label": "Apply filters"
+        },
+        {
+          "selector": "#feed-more-40",
+          "tag": "div",
+          "role": "button",
+          "label": "Load more results"
+        },
+        {
+          "selector": "#res-link-40-0",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #1",
+          "href": "/post/1"
+        },
+        {
+          "selector": "#res-up-40-0",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 1"
+        },
+        {
+          "selector": "#res-link-40-1",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #2",
+          "href": "/post/2"
+        },
+        {
+          "selector": "#res-up-40-1",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 2"
+        },
+        {
+          "selector": "#res-link-40-2",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #3",
+          "href": "/post/3"
+        },
+        {
+          "selector": "#res-up-40-2",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 3"
+        },
+        {
+          "selector": "#res-link-40-3",
+          "tag": "a",
+          "role": "link",
+          "label": "Benchmarking Sub-Millisecond HTML Distillation #4",
+          "href": "/post/4"
+        },
+        {
+          "selector": "#res-up-40-3",
+          "tag": "div",
+          "role": "button",
+          "label": "Upvote post 4"
+        },
+        {
+          "selector": "#cookie-accept-40",
+          "tag": "button",
+          "role": "button",
+          "label": "Accept all cookies"
+        },
+        {
+          "selector": "#cookie-reject-40",
+          "tag": "button",
+          "role": "button",
+          "label": "Reject non-essential"
+        }
+      ],
+      "hidden_traps": [],
+      "visible_anchors": [
+        "Search Results: Rust DOM Parser (740 matches)"
+      ]
+    }
+  ]
+}

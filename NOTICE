@@ -1,0 +1,10 @@
+Inkscrub by Shipmate
+Copyright (c) 2026 Shipmate
+
+Licensed under the GNU Affero General Public License, version 3 only
+(AGPL-3.0-only). See LICENSE. A commercial license is available from
+Shipmate. See COMMERCIAL-LICENSE.md.
+
+Third-party Rust dependencies linked in binary distributions:
+- serde (https://github.com/serde-rs/serde), MIT or Apache-2.0
+- serde_json (https://github.com/serde-rs/json), MIT or Apache-2.0

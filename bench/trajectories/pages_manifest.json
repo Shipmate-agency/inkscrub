@@ -1,0 +1,84 @@
+{
+  "pages": [
+    {
+      "id": "01_saas_admin_s1",
+      "file": "01_saas_admin/step_1.html"
+    },
+    {
+      "id": "01_saas_admin_s2",
+      "file": "01_saas_admin/step_2.html"
+    },
+    {
+      "id": "01_saas_admin_s3",
+      "file": "01_saas_admin/step_3.html"
+    },
+    {
+      "id": "01_saas_admin_s4",
+      "file": "01_saas_admin/step_4.html"
+    },
+    {
+      "id": "01_saas_admin_s5",
+      "file": "01_saas_admin/step_5.html"
+    },
+    {
+      "id": "02_ecommerce_checkout_s1",
+      "file": "02_ecommerce_checkout/step_1.html"
+    },
+    {
+      "id": "02_ecommerce_checkout_s2",
+      "file": "02_ecommerce_checkout/step_2.html"
+    },
+    {
+      "id": "02_ecommerce_checkout_s3",
+      "file": "02_ecommerce_checkout/step_3.html"
+    },
+    {
+      "id": "02_ecommerce_checkout_s4",
+      "file": "02_ecommerce_checkout/step_4.html"
+    },
+    {
+      "id": "02_ecommerce_checkout_s5",
+      "file": "02_ecommerce_checkout/step_5.html"
+    },
+    {
+      "id": "03_billing_invoices_s1",
+      "file": "03_billing_invoices/step_1.html"
+    },
+    {
+      "id": "03_billing_invoices_s2",
+      "file": "03_billing_invoices/step_2.html"
+    },
+    {
+      "id": "03_billing_invoices_s3",
+      "file": "03_billing_invoices/step_3.html"
+    },
+    {
+      "id": "03_billing_invoices_s4",
+      "file": "03_billing_invoices/step_4.html"
+    },
+    {
+      "id": "03_billing_invoices_s5",
+      "file": "03_billing_invoices/step_5.html"
+    },
+    {
+      "id": "04_github_pr_review_s1",
+      "file": "04_github_pr_review/step_1.html"
+    },
+    {
+      "id": "04_github_pr_review_s2",
+      "file": "04_github_pr_review/step_2.html"
+    },
+    {
+      "id": "04_github_pr_review_s3",
+      "file": "04_github_pr_review/step_3.html"
+    },
+    {
+      "id": "04_github_pr_review_s4",
+      "file": "04_github_pr_review/step_4.html"
+    },
+    {
+      "id": "04_github_pr_review_s5",
+      "file": "04_github_pr_review/step_5.html"
+    }
+  ]
+}
